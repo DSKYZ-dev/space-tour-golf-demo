@@ -1,0 +1,5765 @@
+{
+ "version": 1,
+ "courses": [
+  {
+   "venue": "cold-side",
+   "name": "The Cold-Side Club",
+   "holes": {
+    "1": [
+     {
+      "slot": "green",
+      "url": "/courses/cold-side/hole-01-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/cold-side/hole-01-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/cold-side/hole-01-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/cold-side/hole-01-landmark.glb",
+      "at": 0.534,
+      "lateral": -1.33,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "2": [
+     {
+      "slot": "green",
+      "url": "/courses/cold-side/hole-02-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/cold-side/hole-02-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/cold-side/hole-02-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/cold-side/hole-02-landmark.glb",
+      "at": 0.49,
+      "lateral": -39.45,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "3": [
+     {
+      "slot": "green",
+      "url": "/courses/cold-side/hole-03-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/cold-side/hole-03-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/cold-side/hole-03-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/cold-side/hole-03-landmark.glb",
+      "at": 0.686,
+      "lateral": 2.34,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "4": [
+     {
+      "slot": "green",
+      "url": "/courses/cold-side/hole-04-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/cold-side/hole-04-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/cold-side/hole-04-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/cold-side/hole-04-landmark.glb",
+      "at": 0.92,
+      "lateral": 35.01,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "5": [
+     {
+      "slot": "green",
+      "url": "/courses/cold-side/hole-05-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/cold-side/hole-05-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/cold-side/hole-05-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/cold-side/hole-05-landmark.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "6": [
+     {
+      "slot": "green",
+      "url": "/courses/cold-side/hole-06-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/cold-side/hole-06-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/cold-side/hole-06-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/cold-side/hole-06-landmark.glb",
+      "at": 0.5,
+      "lateral": 25.9,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "7": [
+     {
+      "slot": "green",
+      "url": "/courses/cold-side/hole-07-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/cold-side/hole-07-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/cold-side/hole-07-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/cold-side/hole-07-landmark.glb",
+      "at": 0.854,
+      "lateral": 27.35,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "8": [
+     {
+      "slot": "green",
+      "url": "/courses/cold-side/hole-08-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/cold-side/hole-08-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/cold-side/hole-08-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/cold-side/hole-08-landmark.glb",
+      "at": 0.56,
+      "lateral": -5.67,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "9": [
+     {
+      "slot": "green",
+      "url": "/courses/cold-side/hole-09-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/cold-side/hole-09-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/cold-side/hole-09-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/cold-side/hole-09-landmark.glb",
+      "at": 0.94,
+      "lateral": 32.34,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ]
+   }
+  },
+  {
+   "venue": "haze-place",
+   "name": "The Haze Place Golf Club",
+   "holes": {
+    "1": [
+     {
+      "slot": "green",
+      "url": "/courses/haze-place/hole-01-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/haze-place/hole-01-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/haze-place/hole-01-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/haze-place/hole-01-landmark.glb",
+      "at": 0.488,
+      "lateral": 0.37,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "2": [
+     {
+      "slot": "green",
+      "url": "/courses/haze-place/hole-02-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/haze-place/hole-02-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/haze-place/hole-02-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/haze-place/hole-02-landmark.glb",
+      "at": 0.522,
+      "lateral": -37.25,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "3": [
+     {
+      "slot": "green",
+      "url": "/courses/haze-place/hole-03-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/haze-place/hole-03-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/haze-place/hole-03-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/haze-place/hole-03-landmark.glb",
+      "at": 0.87,
+      "lateral": -26.81,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "4": [
+     {
+      "slot": "green",
+      "url": "/courses/haze-place/hole-04-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/haze-place/hole-04-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/haze-place/hole-04-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/haze-place/hole-04-landmark.glb",
+      "at": 0.924,
+      "lateral": -32.71,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "5": [
+     {
+      "slot": "green",
+      "url": "/courses/haze-place/hole-05-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/haze-place/hole-05-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/haze-place/hole-05-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/haze-place/hole-05-landmark.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "6": [
+     {
+      "slot": "green",
+      "url": "/courses/haze-place/hole-06-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/haze-place/hole-06-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/haze-place/hole-06-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/haze-place/hole-06-landmark.glb",
+      "at": 0.469,
+      "lateral": -1.17,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "7": [
+     {
+      "slot": "green",
+      "url": "/courses/haze-place/hole-07-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/haze-place/hole-07-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/haze-place/hole-07-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/haze-place/hole-07-landmark.glb",
+      "at": 0.735,
+      "lateral": 0.03,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "8": [
+     {
+      "slot": "green",
+      "url": "/courses/haze-place/hole-08-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/haze-place/hole-08-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/haze-place/hole-08-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/haze-place/hole-08-landmark.glb",
+      "at": 0.467,
+      "lateral": 25.74,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "9": [
+     {
+      "slot": "green",
+      "url": "/courses/haze-place/hole-09-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/haze-place/hole-09-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/haze-place/hole-09-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/haze-place/hole-09-landmark.glb",
+      "at": 0.94,
+      "lateral": -32.53,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ]
+   }
+  },
+  {
+   "venue": "dawn-ridge",
+   "name": "Dawn Ridge Golf Club",
+   "holes": {
+    "1": [
+     {
+      "slot": "green",
+      "url": "/courses/dawn-ridge/hole-01-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/dawn-ridge/hole-01-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/dawn-ridge/hole-01-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/dawn-ridge/hole-01-landmark.glb",
+      "at": 0.904,
+      "lateral": 33.96,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "2": [
+     {
+      "slot": "green",
+      "url": "/courses/dawn-ridge/hole-02-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/dawn-ridge/hole-02-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/dawn-ridge/hole-02-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/dawn-ridge/hole-02-landmark.glb",
+      "at": 0.493,
+      "lateral": -36.59,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "3": [
+     {
+      "slot": "green",
+      "url": "/courses/dawn-ridge/hole-03-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/dawn-ridge/hole-03-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/dawn-ridge/hole-03-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/dawn-ridge/hole-03-landmark.glb",
+      "at": 0.552,
+      "lateral": -37.7,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "4": [
+     {
+      "slot": "green",
+      "url": "/courses/dawn-ridge/hole-04-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/dawn-ridge/hole-04-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/dawn-ridge/hole-04-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/dawn-ridge/hole-04-landmark.glb",
+      "at": 0.425,
+      "lateral": 27.38,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "5": [
+     {
+      "slot": "green",
+      "url": "/courses/dawn-ridge/hole-05-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/dawn-ridge/hole-05-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/dawn-ridge/hole-05-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/dawn-ridge/hole-05-landmark.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "6": [
+     {
+      "slot": "green",
+      "url": "/courses/dawn-ridge/hole-06-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/dawn-ridge/hole-06-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/dawn-ridge/hole-06-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/dawn-ridge/hole-06-landmark.glb",
+      "at": 0.478,
+      "lateral": 0.9,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "7": [
+     {
+      "slot": "green",
+      "url": "/courses/dawn-ridge/hole-07-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/dawn-ridge/hole-07-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/dawn-ridge/hole-07-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/dawn-ridge/hole-07-landmark.glb",
+      "at": 0.722,
+      "lateral": 0.4,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "8": [
+     {
+      "slot": "green",
+      "url": "/courses/dawn-ridge/hole-08-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/dawn-ridge/hole-08-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/dawn-ridge/hole-08-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/dawn-ridge/hole-08-landmark.glb",
+      "at": 0.535,
+      "lateral": 1.92,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "9": [
+     {
+      "slot": "green",
+      "url": "/courses/dawn-ridge/hole-09-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/dawn-ridge/hole-09-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/dawn-ridge/hole-09-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/dawn-ridge/hole-09-landmark.glb",
+      "at": 0.93,
+      "lateral": -32.8,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ]
+   }
+  },
+  {
+   "venue": "saltglass",
+   "name": "Saltglass Links",
+   "holes": {
+    "1": [
+     {
+      "slot": "green",
+      "url": "/courses/saltglass/hole-01-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/saltglass/hole-01-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/saltglass/hole-01-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/saltglass/hole-01-landmark.glb",
+      "at": 0.481,
+      "lateral": 27.54,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "2": [
+     {
+      "slot": "green",
+      "url": "/courses/saltglass/hole-02-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/saltglass/hole-02-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/saltglass/hole-02-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/saltglass/hole-02-landmark.glb",
+      "at": 0.519,
+      "lateral": 40.56,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "3": [
+     {
+      "slot": "green",
+      "url": "/courses/saltglass/hole-03-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/saltglass/hole-03-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/saltglass/hole-03-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/saltglass/hole-03-landmark.glb",
+      "at": 0.732,
+      "lateral": -1.2,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "4": [
+     {
+      "slot": "green",
+      "url": "/courses/saltglass/hole-04-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/saltglass/hole-04-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/saltglass/hole-04-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/saltglass/hole-04-landmark.glb",
+      "at": 0.537,
+      "lateral": -4.7,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "5": [
+     {
+      "slot": "green",
+      "url": "/courses/saltglass/hole-05-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/saltglass/hole-05-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/saltglass/hole-05-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/saltglass/hole-05-landmark.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "6": [
+     {
+      "slot": "green",
+      "url": "/courses/saltglass/hole-06-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/saltglass/hole-06-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/saltglass/hole-06-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/saltglass/hole-06-landmark.glb",
+      "at": 0.442,
+      "lateral": -0.7,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "7": [
+     {
+      "slot": "green",
+      "url": "/courses/saltglass/hole-07-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/saltglass/hole-07-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/saltglass/hole-07-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/saltglass/hole-07-landmark.glb",
+      "at": 0.597,
+      "lateral": -0.15,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "8": [
+     {
+      "slot": "green",
+      "url": "/courses/saltglass/hole-08-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/saltglass/hole-08-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/saltglass/hole-08-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/saltglass/hole-08-landmark.glb",
+      "at": 0.901,
+      "lateral": -33.07,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "9": [
+     {
+      "slot": "green",
+      "url": "/courses/saltglass/hole-09-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/saltglass/hole-09-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/saltglass/hole-09-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/saltglass/hole-09-landmark.glb",
+      "at": 0.718,
+      "lateral": 35.02,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ]
+   }
+  },
+  {
+   "venue": "white-spire",
+   "name": "White Spire Alpine Club",
+   "holes": {
+    "1": [
+     {
+      "slot": "green",
+      "url": "/courses/white-spire/hole-01-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/white-spire/hole-01-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/white-spire/hole-01-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/white-spire/hole-01-landmark.glb",
+      "at": 0.481,
+      "lateral": 23.95,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "2": [
+     {
+      "slot": "green",
+      "url": "/courses/white-spire/hole-02-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/white-spire/hole-02-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/white-spire/hole-02-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/white-spire/hole-02-landmark.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "3": [
+     {
+      "slot": "green",
+      "url": "/courses/white-spire/hole-03-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/white-spire/hole-03-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/white-spire/hole-03-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/white-spire/hole-03-landmark.glb",
+      "at": 0.401,
+      "lateral": -36.25,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "4": [
+     {
+      "slot": "green",
+      "url": "/courses/white-spire/hole-04-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/white-spire/hole-04-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/white-spire/hole-04-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/white-spire/hole-04-landmark.glb",
+      "at": 0.509,
+      "lateral": 2.7,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "5": [
+     {
+      "slot": "green",
+      "url": "/courses/white-spire/hole-05-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/white-spire/hole-05-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/white-spire/hole-05-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/white-spire/hole-05-landmark.glb",
+      "at": 0.444,
+      "lateral": 41.23,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "6": [
+     {
+      "slot": "green",
+      "url": "/courses/white-spire/hole-06-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/white-spire/hole-06-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/white-spire/hole-06-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/white-spire/hole-06-landmark.glb",
+      "at": 0.949,
+      "lateral": -33.32,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "7": [
+     {
+      "slot": "green",
+      "url": "/courses/white-spire/hole-07-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/white-spire/hole-07-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/white-spire/hole-07-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/white-spire/hole-07-landmark.glb",
+      "at": 0.651,
+      "lateral": 1.92,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "8": [
+     {
+      "slot": "green",
+      "url": "/courses/white-spire/hole-08-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/white-spire/hole-08-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/white-spire/hole-08-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/white-spire/hole-08-landmark.glb",
+      "at": 0.518,
+      "lateral": 1.36,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "9": [
+     {
+      "slot": "green",
+      "url": "/courses/white-spire/hole-09-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/white-spire/hole-09-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/white-spire/hole-09-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/white-spire/hole-09-landmark.glb",
+      "at": 0.731,
+      "lateral": -31.86,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ]
+   }
+  },
+  {
+   "venue": "copper-sky",
+   "name": "Copper Sky Reserve",
+   "holes": {
+    "1": [
+     {
+      "slot": "green",
+      "url": "/courses/copper-sky/hole-01-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/copper-sky/hole-01-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/copper-sky/hole-01-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/copper-sky/hole-01-landmark.glb",
+      "at": 0.933,
+      "lateral": 34.88,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "2": [
+     {
+      "slot": "green",
+      "url": "/courses/copper-sky/hole-02-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/copper-sky/hole-02-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/copper-sky/hole-02-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/copper-sky/hole-02-landmark.glb",
+      "at": 0.433,
+      "lateral": 40.25,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "3": [
+     {
+      "slot": "green",
+      "url": "/courses/copper-sky/hole-03-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/copper-sky/hole-03-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/copper-sky/hole-03-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/copper-sky/hole-03-landmark.glb",
+      "at": 0.785,
+      "lateral": -37.82,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "4": [
+     {
+      "slot": "green",
+      "url": "/courses/copper-sky/hole-04-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/copper-sky/hole-04-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/copper-sky/hole-04-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/copper-sky/hole-04-landmark.glb",
+      "at": 0.532,
+      "lateral": -4.85,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "5": [
+     {
+      "slot": "green",
+      "url": "/courses/copper-sky/hole-05-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/copper-sky/hole-05-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/copper-sky/hole-05-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/copper-sky/hole-05-landmark.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "6": [
+     {
+      "slot": "green",
+      "url": "/courses/copper-sky/hole-06-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/copper-sky/hole-06-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/copper-sky/hole-06-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/copper-sky/hole-06-landmark.glb",
+      "at": 0.428,
+      "lateral": 0.23,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "7": [
+     {
+      "slot": "green",
+      "url": "/courses/copper-sky/hole-07-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/copper-sky/hole-07-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/copper-sky/hole-07-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/copper-sky/hole-07-landmark.glb",
+      "at": 0.647,
+      "lateral": 0.42,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "8": [
+     {
+      "slot": "green",
+      "url": "/courses/copper-sky/hole-08-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/copper-sky/hole-08-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/copper-sky/hole-08-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/copper-sky/hole-08-landmark.glb",
+      "at": 0.44,
+      "lateral": 26.19,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "9": [
+     {
+      "slot": "green",
+      "url": "/courses/copper-sky/hole-09-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/copper-sky/hole-09-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/copper-sky/hole-09-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/copper-sky/hole-09-landmark.glb",
+      "at": 0.733,
+      "lateral": 36.64,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ]
+   }
+  },
+  {
+   "venue": "io",
+   "name": "The IO Volcano Golf Club",
+   "holes": {
+    "1": [
+     {
+      "slot": "green",
+      "url": "/courses/io/hole-01-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/io/hole-01-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/io/hole-01-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/io/hole-01-landmark.glb",
+      "at": 0.417,
+      "lateral": 1.36,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "2": [
+     {
+      "slot": "green",
+      "url": "/courses/io/hole-02-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/io/hole-02-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/io/hole-02-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/io/hole-02-landmark.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "3": [
+     {
+      "slot": "green",
+      "url": "/courses/io/hole-03-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/io/hole-03-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/io/hole-03-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/io/hole-03-landmark.glb",
+      "at": 0.701,
+      "lateral": -0.82,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "4": [
+     {
+      "slot": "green",
+      "url": "/courses/io/hole-04-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/io/hole-04-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/io/hole-04-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/io/hole-04-landmark.glb",
+      "at": 0.504,
+      "lateral": -2.06,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "5": [
+     {
+      "slot": "green",
+      "url": "/courses/io/hole-05-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/io/hole-05-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/io/hole-05-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/io/hole-05-landmark.glb",
+      "at": 0.429,
+      "lateral": -37.13,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "6": [
+     {
+      "slot": "green",
+      "url": "/courses/io/hole-06-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/io/hole-06-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/io/hole-06-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/io/hole-06-landmark.glb",
+      "at": 0.49,
+      "lateral": 25.65,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "7": [
+     {
+      "slot": "green",
+      "url": "/courses/io/hole-07-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/io/hole-07-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/io/hole-07-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/io/hole-07-landmark.glb",
+      "at": 0.804,
+      "lateral": -28.97,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "8": [
+     {
+      "slot": "green",
+      "url": "/courses/io/hole-08-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/io/hole-08-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/io/hole-08-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/io/hole-08-landmark.glb",
+      "at": 0.931,
+      "lateral": 32.96,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "9": [
+     {
+      "slot": "green",
+      "url": "/courses/io/hole-09-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/io/hole-09-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/io/hole-09-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/io/hole-09-landmark.glb",
+      "at": 0.94,
+      "lateral": -32.19,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ]
+   }
+  },
+  {
+   "venue": "europa",
+   "name": "Europa Water-world Golf Club",
+   "holes": {
+    "1": [
+     {
+      "slot": "green",
+      "url": "/courses/europa/hole-01-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/europa/hole-01-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/europa/hole-01-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/europa/hole-01-landmark.glb",
+      "at": 0.475,
+      "lateral": 0.59,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "2": [
+     {
+      "slot": "green",
+      "url": "/courses/europa/hole-02-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/europa/hole-02-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/europa/hole-02-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/europa/hole-02-landmark.glb",
+      "at": 0.506,
+      "lateral": -39.49,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "3": [
+     {
+      "slot": "green",
+      "url": "/courses/europa/hole-03-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/europa/hole-03-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/europa/hole-03-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/europa/hole-03-landmark.glb",
+      "at": 0.421,
+      "lateral": 34,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "4": [
+     {
+      "slot": "green",
+      "url": "/courses/europa/hole-04-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/europa/hole-04-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/europa/hole-04-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/europa/hole-04-landmark.glb",
+      "at": 0.534,
+      "lateral": 1.31,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "5": [
+     {
+      "slot": "green",
+      "url": "/courses/europa/hole-05-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/europa/hole-05-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/europa/hole-05-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/europa/hole-05-landmark.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "6": [
+     {
+      "slot": "green",
+      "url": "/courses/europa/hole-06-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/europa/hole-06-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/europa/hole-06-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/europa/hole-06-landmark.glb",
+      "at": 0.413,
+      "lateral": 26.31,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "7": [
+     {
+      "slot": "green",
+      "url": "/courses/europa/hole-07-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/europa/hole-07-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/europa/hole-07-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/europa/hole-07-landmark.glb",
+      "at": 0.654,
+      "lateral": -0.03,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "8": [
+     {
+      "slot": "green",
+      "url": "/courses/europa/hole-08-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/europa/hole-08-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/europa/hole-08-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/europa/hole-08-landmark.glb",
+      "at": 0.927,
+      "lateral": 34.54,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "9": [
+     {
+      "slot": "green",
+      "url": "/courses/europa/hole-09-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/europa/hole-09-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/europa/hole-09-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/europa/hole-09-landmark.glb",
+      "at": 0.729,
+      "lateral": 37.69,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ]
+   }
+  },
+  {
+   "venue": "titan",
+   "name": "Kraken Lantern Links",
+   "holes": {
+    "1": [
+     {
+      "slot": "green",
+      "url": "/courses/titan/hole-01-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/titan/hole-01-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/titan/hole-01-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/titan/hole-01-landmark.glb",
+      "at": 0.556,
+      "lateral": -3.98,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "2": [
+     {
+      "slot": "green",
+      "url": "/courses/titan/hole-02-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/titan/hole-02-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/titan/hole-02-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/titan/hole-02-landmark.glb",
+      "at": 0.466,
+      "lateral": 43.12,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "3": [
+     {
+      "slot": "green",
+      "url": "/courses/titan/hole-03-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/titan/hole-03-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/titan/hole-03-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/titan/hole-03-landmark.glb",
+      "at": 0.645,
+      "lateral": 0.56,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "4": [
+     {
+      "slot": "green",
+      "url": "/courses/titan/hole-04-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/titan/hole-04-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/titan/hole-04-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/titan/hole-04-landmark.glb",
+      "at": 0.913,
+      "lateral": 32.82,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "5": [
+     {
+      "slot": "green",
+      "url": "/courses/titan/hole-05-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/titan/hole-05-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/titan/hole-05-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/titan/hole-05-landmark.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "6": [
+     {
+      "slot": "green",
+      "url": "/courses/titan/hole-06-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/titan/hole-06-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/titan/hole-06-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/titan/hole-06-landmark.glb",
+      "at": 0.441,
+      "lateral": -1.23,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "7": [
+     {
+      "slot": "green",
+      "url": "/courses/titan/hole-07-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/titan/hole-07-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/titan/hole-07-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/titan/hole-07-landmark.glb",
+      "at": 0.578,
+      "lateral": -0.84,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "8": [
+     {
+      "slot": "green",
+      "url": "/courses/titan/hole-08-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/titan/hole-08-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/titan/hole-08-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/titan/hole-08-landmark.glb",
+      "at": 0.502,
+      "lateral": 26.33,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "9": [
+     {
+      "slot": "green",
+      "url": "/courses/titan/hole-09-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/titan/hole-09-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/titan/hole-09-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/titan/hole-09-landmark.glb",
+      "at": 0.753,
+      "lateral": -38.55,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ]
+   }
+  },
+  {
+   "venue": "enceladus",
+   "name": "South Plume Invitational",
+   "holes": {
+    "1": [
+     {
+      "slot": "green",
+      "url": "/courses/enceladus/hole-01-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/enceladus/hole-01-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/enceladus/hole-01-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/enceladus/hole-01-landmark.glb",
+      "at": 0.485,
+      "lateral": 25.81,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "2": [
+     {
+      "slot": "green",
+      "url": "/courses/enceladus/hole-02-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/enceladus/hole-02-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/enceladus/hole-02-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/enceladus/hole-02-landmark.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "3": [
+     {
+      "slot": "green",
+      "url": "/courses/enceladus/hole-03-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/enceladus/hole-03-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/enceladus/hole-03-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/enceladus/hole-03-landmark.glb",
+      "at": 0.737,
+      "lateral": 0.38,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "4": [
+     {
+      "slot": "green",
+      "url": "/courses/enceladus/hole-04-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/enceladus/hole-04-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/enceladus/hole-04-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/enceladus/hole-04-landmark.glb",
+      "at": 0.524,
+      "lateral": 2.03,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "5": [
+     {
+      "slot": "green",
+      "url": "/courses/enceladus/hole-05-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/enceladus/hole-05-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/enceladus/hole-05-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/enceladus/hole-05-landmark.glb",
+      "at": 0.457,
+      "lateral": -42.38,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "6": [
+     {
+      "slot": "green",
+      "url": "/courses/enceladus/hole-06-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/enceladus/hole-06-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/enceladus/hole-06-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/enceladus/hole-06-landmark.glb",
+      "at": 0.918,
+      "lateral": -33.5,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "7": [
+     {
+      "slot": "green",
+      "url": "/courses/enceladus/hole-07-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/enceladus/hole-07-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/enceladus/hole-07-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/enceladus/hole-07-landmark.glb",
+      "at": 0.425,
+      "lateral": 36.26,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "8": [
+     {
+      "slot": "green",
+      "url": "/courses/enceladus/hole-08-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/enceladus/hole-08-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/enceladus/hole-08-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/enceladus/hole-08-landmark.glb",
+      "at": 0.465,
+      "lateral": 3.81,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "9": [
+     {
+      "slot": "green",
+      "url": "/courses/enceladus/hole-09-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/enceladus/hole-09-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/enceladus/hole-09-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/enceladus/hole-09-landmark.glb",
+      "at": 0.702,
+      "lateral": 35.7,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ]
+   }
+  },
+  {
+   "venue": "titania",
+   "name": "Herschel Rift Golf Society",
+   "holes": {
+    "1": [
+     {
+      "slot": "green",
+      "url": "/courses/titania/hole-01-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/titania/hole-01-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/titania/hole-01-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/titania/hole-01-landmark.glb",
+      "at": 0.924,
+      "lateral": -32.54,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "2": [
+     {
+      "slot": "green",
+      "url": "/courses/titania/hole-02-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/titania/hole-02-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/titania/hole-02-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/titania/hole-02-landmark.glb",
+      "at": 0.506,
+      "lateral": -40.58,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "3": [
+     {
+      "slot": "green",
+      "url": "/courses/titania/hole-03-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/titania/hole-03-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/titania/hole-03-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/titania/hole-03-landmark.glb",
+      "at": 0.391,
+      "lateral": -40.55,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "4": [
+     {
+      "slot": "green",
+      "url": "/courses/titania/hole-04-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/titania/hole-04-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/titania/hole-04-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/titania/hole-04-landmark.glb",
+      "at": 0.499,
+      "lateral": -1.52,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "5": [
+     {
+      "slot": "green",
+      "url": "/courses/titania/hole-05-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/titania/hole-05-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/titania/hole-05-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/titania/hole-05-landmark.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "6": [
+     {
+      "slot": "green",
+      "url": "/courses/titania/hole-06-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/titania/hole-06-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/titania/hole-06-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/titania/hole-06-landmark.glb",
+      "at": 0.519,
+      "lateral": -5.72,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "7": [
+     {
+      "slot": "green",
+      "url": "/courses/titania/hole-07-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/titania/hole-07-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/titania/hole-07-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/titania/hole-07-landmark.glb",
+      "at": 0.644,
+      "lateral": 0.05,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "8": [
+     {
+      "slot": "green",
+      "url": "/courses/titania/hole-08-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/titania/hole-08-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/titania/hole-08-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/titania/hole-08-landmark.glb",
+      "at": 0.482,
+      "lateral": 26.18,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "9": [
+     {
+      "slot": "green",
+      "url": "/courses/titania/hole-09-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/titania/hole-09-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/titania/hole-09-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/titania/hole-09-landmark.glb",
+      "at": 0.712,
+      "lateral": -37.06,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ]
+   }
+  },
+  {
+   "venue": "oberon",
+   "name": "Oberon Deep Crown Club",
+   "holes": {
+    "1": [
+     {
+      "slot": "green",
+      "url": "/courses/oberon/hole-01-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/oberon/hole-01-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/oberon/hole-01-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/oberon/hole-01-landmark.glb",
+      "at": 0.41,
+      "lateral": -2.41,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "2": [
+     {
+      "slot": "green",
+      "url": "/courses/oberon/hole-02-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/oberon/hole-02-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/oberon/hole-02-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/oberon/hole-02-landmark.glb",
+      "at": 0.457,
+      "lateral": 41.18,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "3": [
+     {
+      "slot": "green",
+      "url": "/courses/oberon/hole-03-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/oberon/hole-03-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/oberon/hole-03-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/oberon/hole-03-landmark.glb",
+      "at": 0.888,
+      "lateral": 29.34,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "4": [
+     {
+      "slot": "green",
+      "url": "/courses/oberon/hole-04-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/oberon/hole-04-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/oberon/hole-04-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/oberon/hole-04-landmark.glb",
+      "at": 0.907,
+      "lateral": 34.2,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "5": [
+     {
+      "slot": "green",
+      "url": "/courses/oberon/hole-05-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/oberon/hole-05-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/oberon/hole-05-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/oberon/hole-05-landmark.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "6": [
+     {
+      "slot": "green",
+      "url": "/courses/oberon/hole-06-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/oberon/hole-06-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/oberon/hole-06-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/oberon/hole-06-landmark.glb",
+      "at": 0.469,
+      "lateral": 24.6,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "7": [
+     {
+      "slot": "green",
+      "url": "/courses/oberon/hole-07-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/oberon/hole-07-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/oberon/hole-07-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/oberon/hole-07-landmark.glb",
+      "at": 0.74,
+      "lateral": 1.02,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "8": [
+     {
+      "slot": "green",
+      "url": "/courses/oberon/hole-08-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/oberon/hole-08-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/oberon/hole-08-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/oberon/hole-08-landmark.glb",
+      "at": 0.491,
+      "lateral": 2.14,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "9": [
+     {
+      "slot": "green",
+      "url": "/courses/oberon/hole-09-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/oberon/hole-09-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/oberon/hole-09-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/oberon/hole-09-landmark.glb",
+      "at": 0.93,
+      "lateral": -32.5,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ]
+   }
+  },
+  {
+   "venue": "triton",
+   "name": "Retrograde Frost Club",
+   "holes": {
+    "1": [
+     {
+      "slot": "green",
+      "url": "/courses/triton/hole-01-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/triton/hole-01-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/triton/hole-01-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/triton/hole-01-landmark.glb",
+      "at": 0.501,
+      "lateral": 26.23,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "2": [
+     {
+      "slot": "green",
+      "url": "/courses/triton/hole-02-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/triton/hole-02-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/triton/hole-02-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/triton/hole-02-landmark.glb",
+      "at": 0.461,
+      "lateral": -42.52,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "3": [
+     {
+      "slot": "green",
+      "url": "/courses/triton/hole-03-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/triton/hole-03-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/triton/hole-03-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/triton/hole-03-landmark.glb",
+      "at": 0.456,
+      "lateral": -35.63,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "4": [
+     {
+      "slot": "green",
+      "url": "/courses/triton/hole-04-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/triton/hole-04-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/triton/hole-04-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/triton/hole-04-landmark.glb",
+      "at": 0.509,
+      "lateral": 0.41,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "5": [
+     {
+      "slot": "green",
+      "url": "/courses/triton/hole-05-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/triton/hole-05-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/triton/hole-05-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/triton/hole-05-landmark.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "6": [
+     {
+      "slot": "green",
+      "url": "/courses/triton/hole-06-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/triton/hole-06-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/triton/hole-06-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/triton/hole-06-landmark.glb",
+      "at": 0.946,
+      "lateral": -32.14,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "7": [
+     {
+      "slot": "green",
+      "url": "/courses/triton/hole-07-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/triton/hole-07-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/triton/hole-07-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/triton/hole-07-landmark.glb",
+      "at": 0.655,
+      "lateral": -0.12,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "8": [
+     {
+      "slot": "green",
+      "url": "/courses/triton/hole-08-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/triton/hole-08-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/triton/hole-08-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/triton/hole-08-landmark.glb",
+      "at": 0.54,
+      "lateral": -0.02,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "9": [
+     {
+      "slot": "green",
+      "url": "/courses/triton/hole-09-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/triton/hole-09-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/triton/hole-09-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/triton/hole-09-landmark.glb",
+      "at": 0.79,
+      "lateral": 36.43,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ]
+   }
+  },
+  {
+   "venue": "proteus",
+   "name": "Black Keel Golf Works",
+   "holes": {
+    "1": [
+     {
+      "slot": "green",
+      "url": "/courses/proteus/hole-01-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/proteus/hole-01-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/proteus/hole-01-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/proteus/hole-01-landmark.glb",
+      "at": 0.54,
+      "lateral": -4.61,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "2": [
+     {
+      "slot": "green",
+      "url": "/courses/proteus/hole-02-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/proteus/hole-02-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/proteus/hole-02-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/proteus/hole-02-landmark.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "3": [
+     {
+      "slot": "green",
+      "url": "/courses/proteus/hole-03-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/proteus/hole-03-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/proteus/hole-03-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/proteus/hole-03-landmark.glb",
+      "at": 0.673,
+      "lateral": 0.56,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "4": [
+     {
+      "slot": "green",
+      "url": "/courses/proteus/hole-04-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/proteus/hole-04-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/proteus/hole-04-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/proteus/hole-04-landmark.glb",
+      "at": 0.449,
+      "lateral": 1.36,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "5": [
+     {
+      "slot": "green",
+      "url": "/courses/proteus/hole-05-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/proteus/hole-05-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/proteus/hole-05-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/proteus/hole-05-landmark.glb",
+      "at": 0.458,
+      "lateral": -41.44,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "6": [
+     {
+      "slot": "green",
+      "url": "/courses/proteus/hole-06-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/proteus/hole-06-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/proteus/hole-06-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/proteus/hole-06-landmark.glb",
+      "at": 0.935,
+      "lateral": 31.44,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "7": [
+     {
+      "slot": "green",
+      "url": "/courses/proteus/hole-07-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/proteus/hole-07-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/proteus/hole-07-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/proteus/hole-07-landmark.glb",
+      "at": 0.887,
+      "lateral": 31.51,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "8": [
+     {
+      "slot": "green",
+      "url": "/courses/proteus/hole-08-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/proteus/hole-08-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/proteus/hole-08-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/proteus/hole-08-landmark.glb",
+      "at": 0.433,
+      "lateral": 27.67,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "9": [
+     {
+      "slot": "green",
+      "url": "/courses/proteus/hole-09-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/proteus/hole-09-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/proteus/hole-09-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/proteus/hole-09-landmark.glb",
+      "at": 0.93,
+      "lateral": 31.93,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ]
+   }
+  },
+  {
+   "venue": "pluto",
+   "name": "Heart of Night Golf Club",
+   "holes": {
+    "1": [
+     {
+      "slot": "green",
+      "url": "/courses/pluto/hole-01-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/pluto/hole-01-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/pluto/hole-01-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/pluto/hole-01-landmark.glb",
+      "at": 0.543,
+      "lateral": 3.57,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "2": [
+     {
+      "slot": "green",
+      "url": "/courses/pluto/hole-02-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/pluto/hole-02-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/pluto/hole-02-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/pluto/hole-02-landmark.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "3": [
+     {
+      "slot": "green",
+      "url": "/courses/pluto/hole-03-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/pluto/hole-03-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/pluto/hole-03-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/pluto/hole-03-landmark.glb",
+      "at": 0.743,
+      "lateral": 0.39,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "4": [
+     {
+      "slot": "green",
+      "url": "/courses/pluto/hole-04-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/pluto/hole-04-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/pluto/hole-04-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/pluto/hole-04-landmark.glb",
+      "at": 0.485,
+      "lateral": 2.88,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "5": [
+     {
+      "slot": "green",
+      "url": "/courses/pluto/hole-05-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/pluto/hole-05-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/pluto/hole-05-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/pluto/hole-05-landmark.glb",
+      "at": 0.527,
+      "lateral": -34.42,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "6": [
+     {
+      "slot": "green",
+      "url": "/courses/pluto/hole-06-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/pluto/hole-06-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/pluto/hole-06-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/pluto/hole-06-landmark.glb",
+      "at": 0.443,
+      "lateral": 26.2,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "7": [
+     {
+      "slot": "green",
+      "url": "/courses/pluto/hole-07-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/pluto/hole-07-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/pluto/hole-07-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/pluto/hole-07-landmark.glb",
+      "at": 0.428,
+      "lateral": 34.98,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "8": [
+     {
+      "slot": "green",
+      "url": "/courses/pluto/hole-08-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/pluto/hole-08-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/pluto/hole-08-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/pluto/hole-08-landmark.glb",
+      "at": 0.947,
+      "lateral": -33.22,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ],
+    "9": [
+     {
+      "slot": "green",
+      "url": "/courses/pluto/hole-09-green.glb",
+      "at": 1,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "tee",
+      "url": "/courses/pluto/hole-09-tee.glb",
+      "at": 0,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "fairway",
+      "url": "/courses/pluto/hole-09-fairway.glb",
+      "at": 0.5,
+      "lateral": 0,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     },
+     {
+      "slot": "landmark",
+      "url": "/courses/pluto/hole-09-landmark.glb",
+      "at": 0.752,
+      "lateral": 33.57,
+      "y": 0,
+      "rot": 0,
+      "scale": 1,
+      "optional": true
+     }
+    ]
+   }
+  }
+ ]
+}

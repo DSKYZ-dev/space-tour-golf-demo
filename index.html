@@ -1,0 +1,920 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#080d17" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Solar Mayhem" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png" />
+    <title>Space Tour Golf: Solar Mayhem</title>
+    <script>
+      // Pick the portrait or landscape stylesheet before first paint (see src/ui/orientation.ts).
+      document.documentElement.classList.add(matchMedia("(orientation: portrait)").matches ? "orient-portrait" : "orient-landscape");
+    </script>
+    <link rel="icon" type="image/svg+xml" href="./brand/dafe-mark.svg" />
+    <meta name="author" content="DAFE Productions" />
+    <meta property="og:site_name" content="DSKYZINVESTMENTS - DAFE PRODUCTIONS" />
+    <meta name="application-name" content="Space Tour Golf: Solar Mayhem" />
+    <meta name="description" content="Space Tour Golf: Solar Mayhem is an interplanetary golf championship through fifteen venues across eight worlds, with rivalries, recovery and clubhouse mayhem." />
+    <meta property="og:title" content="Space Tour Golf: Solar Mayhem" />
+    <meta property="og:description" content="Play fifteen courses across eight worlds, choose from 21 Golfers including eight alien species, and chase the title in Space Tour Golf: Solar Mayhem." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://dskyz-dev.github.io/space-tour-golf-demo/" />
+    <meta property="og:image" content="https://dskyz-dev.github.io/space-tour-golf-demo/og-cover.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Space Tour Golf: Solar Mayhem — tour hub with the first-tee backdrop" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Space Tour Golf: Solar Mayhem" />
+    <meta name="twitter:description" content="Play fifteen courses across eight worlds, choose from 21 Golfers including eight alien species, and chase the title in Space Tour Golf: Solar Mayhem." />
+    <meta name="twitter:image" content="https://dskyz-dev.github.io/space-tour-golf-demo/og-cover.jpg" />
+    <script type="module" crossorigin src="./assets/index-BlJlrcFW.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-cNbiz2UN.css">
+  </head>
+  <body>
+    <canvas id="scene" tabindex="-1"></canvas>
+    <div class="vignette"></div>
+    <div class="grain"></div>
+    <div id="btOverlay" class="bt-overlay" aria-hidden="true">
+      <i class="bt-bar bt-bar-top"></i>
+      <i class="bt-bar bt-bar-bottom"></i>
+      <div class="bt-flash"></div>
+      <div class="bt-label"><b id="btTitle">BULLET TIME</b><span id="btSub">TIME DILATION · 16%</span></div>
+    </div>
+
+    <div id="hudRoot" class="hud hidden">
+      <section id="roamHud" class="roam-hud">
+        <div class="roam-top">
+          <div class="brand-chip">
+            <span class="brand-mark" aria-hidden="true">✦</span>
+            <div><small class="tour-signature">Space Tour Golf: Solar Mayhem</small><b data-venue>DAWN RIDGE GOLF CLUB</b><small class="golfer-tag"><b data-golfer>Alex Vale</b> · <span data-golfer-role>The Architect</span> · <span id="roamHole">HOLE 1 · PAR 4</span></small></div>
+          </div>
+          <div class="chaos-card" id="chaosCard">
+            <div class="chaos-head"><span id="chaosTitle">MAYHEM WINDOW</span><span id="roamStars" class="stars tees" role="img" aria-label="Wanted level: six golf tees"></span></div>
+            <div class="chaos-bar"><i id="chaosFill"></i></div>
+            <div class="chaos-foot"><span><b id="mayhemTimer">60</b><em id="mayhemUnit">s LEFT</em></span><span>RAGE <b id="rageValue">0</b>%</span><span>CASH <b id="walletChip">$300</b></span></div>
+            <div class="rage-bar"><i id="rageFill"></i></div>
+            <div class="vital-line"><span>HEALTH <b id="hpValue">100</b></span><div class="vital-bar hp"><i id="hpFill"></i></div></div>
+            <div class="vital-line focus-line"><span>FOCUS <b id="focusValue">0</b></span><div class="vital-bar focus"><i id="focusFill"></i><u class="tick full" title="True Bullet Time at 100"></u></div></div>
+            <div class="focus-state" id="focusState">BUILDING · R = FOCUS RUSH · 100 = BULLET TIME</div>
+            <div id="powerupStrip" class="powerup-strip hidden" aria-live="polite"></div>
+          </div>
+          <div class="top-actions">
+            <button id="btnSkills" class="btn tiny">TALENTS</button>
+            <button id="btnRecover" class="btn tiny">RECOVER</button>
+            <button id="btnCard" class="btn tiny">CARD</button>
+            <button id="btnHelp" class="btn tiny icon" aria-label="Course menu" title="Course menu: options, how to play, quit">?</button>
+          </div>
+        </div>
+        <div class="roam-brief">
+          <div class="story-strip">
+            <span id="storyAlignment" class="story-tag">STORY</span>
+            <span id="storySummary" class="story-summary">Championship</span>
+            <span id="clubTag" class="club-tag hidden">INSIDE CLUBHOUSE</span>
+            <span id="buildingChip" class="building-chip hidden">WRECKED <b id="buildingCount">0/0</b></span>
+          </div>
+          <div class="objective-card">
+            <div class="eyebrow">TODAY'S ASSIGNMENT</div>
+            <div id="roamObjective" class="objective-text">Read the story. Choose your answer.</div>
+            <div class="hole-name" id="roamName">FIRST LIGHT</div>
+            <div class="hole-signature hidden" id="roamSignature"></div>
+          </div>
+          <div class="rival-card" id="rivalHint">
+            <div class="rival-portrait">VC</div>
+            <div class="rival-body">
+              <span class="rival-name">VINCE “VIPER” COLE</span>
+              <div class="tilt"><i id="tiltFill"></i></div>
+              <small>TILT <b id="tiltFillValue">32</b></small>
+            </div>
+          </div>
+        </div>
+        <div id="fightCard" class="fight-card hidden">
+          <div class="fight-top"><span>2-ON-1 BRAWL</span><b id="focusBurstHint">R · FOCUS</b></div>
+          <div class="fight-row"><span>VINCE</span><div class="fight-bar"><i id="vinceFill"></i></div><b id="vinceHp">0</b></div>
+          <div class="fight-row"><span>DEX</span><div class="fight-bar dex"><i id="dexFill"></i></div><b id="dexHp">0</b></div>
+        </div>
+        <div class="roam-controls">WASD + Q/E MOVE/STRAFE <span>·</span> SHIFT RUN / TAP DODGE <span>·</span> SPACE JUMP <span>·</span> CLICK COMBO <span>·</span> 1-4 STYLES <span>·</span> RMB GUARD / TAP PARRY <span>·</span> R FOCUS: RUSH ANYTIME · BULLET TIME AT 100 <span>·</span> TAP E USE/THROW <span>·</span> F SNATCH <span>·</span> G GRAB <span>·</span> H HECKLE <span>·</span> C TALENTS <span>·</span> K RECOVER</div>
+        <div id="styleBar" class="style-bar" role="group" aria-label="Fighting style">
+          <div class="style-now"><small>FIGHTING STYLE</small><b id="styleName">WING CHUN</b><span id="styleStep">CHAIN JAB</span></div>
+          <div id="stylePips" class="style-pips"></div>
+          <button id="styleFocusBtn" class="style-focus-btn" type="button" title="Spend Focus: Focus Rush with any Focus, true Bullet Time at 100"><kbd>R</kbd><b id="styleFocusText">FOCUS</b></button>
+        </div>
+        <div id="abilityBar" class="ability-bar" role="group" aria-label="Golfer abilities"></div>
+        <div id="cartRadio" class="cart-radio hidden" aria-live="polite"></div>
+        <div id="roamPrompt" class="prompt hidden"><kbd>E</kbd><span id="roamPromptText">Talk trash</span></div>
+        <div id="heldInfo" class="held-info hidden"><span>IN YOUR HANDS</span><b id="heldName">Folding chair</b><small>CLICK SWING · E THROW · G DROP</small></div>
+        <div id="fanCard" class="fan-card hidden">
+          <div class="fan-head"><span id="fanRole" class="fan-role">SEASON TICKET · 41 YEARS</span><span id="fanMood" class="fan-mood">CHILL</span></div>
+          <div class="fan-name" id="fanName">Marge Okafor</div>
+          <div class="fan-grid">
+            <span>WEAPON <b id="fanWeapon">Umbrella</b></span>
+            <span>TRIGGER <b id="fanTrigger">Heckling</b></span>
+            <span>WEAKNESS <b id="fanWeakness">Manners</b></span>
+          </div>
+          <div class="fan-hint" id="fanHint">E · Tip your cap</div>
+        </div>
+        <div id="cartInfo" class="cart-info hidden"><span id="cartLabel">CART</span><b id="cartSpeed">0 MPH</b><small>W/S gas · brake · A/D steer · SPACE handbrake · E out</small></div>
+        <div id="comboBadge" class="combo-badge hidden"><b id="comboNum">1 HIT</b><span id="comboName">COMBO</span></div>
+      </section>
+
+      <section id="golfHud" class="golf-hud">
+        <div class="golf-top">
+          <div class="hole-badge">
+            <span class="hole-label">HOLE</span>
+            <b id="golfHole">1</b>
+            <div class="hole-meta"><span id="golfPar">PAR 4</span><span id="golfYards">373 YDS</span></div>
+          </div>
+          <div class="cond-chips">
+            <div class="chip wind-chip" id="windChip">
+              <span id="windArrow" class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 2.4 21.2 21l-9.2-4.7L2.8 21 12 2.4Z"/></svg></span>
+              <div class="wind-copy"><small id="windChipLabel"></small><b id="windText">7 MPH</b><span id="windDir" class="wind-dir">NW · HELPING</span></div>
+            </div>
+            <div class="chip" id="elevChip">
+              <small>ELEVATION</small><b id="elevText">+2 FT</b>
+            </div>
+            <div class="chip gravity-chip" id="gravityChip">
+              <small>GRAVITY</small><b id="gravityText">1.00 G</b><span id="gravityNote">EARTH NORMAL</span>
+            </div>
+            <div class="chip rage-chip" id="rageChip">
+              <small>RAGE</small><b id="golfRage">0%</b><span id="golfRageBonus">+0% POWER</span>
+            </div>
+            <div class="chip focus-chip" id="focusChip" role="button" tabindex="0" aria-label="Arm or cancel Focus Shot" aria-pressed="false">
+              <small>FOCUS <span id="focusShotTag">T · FOCUS SHOT</span></small><b id="golfFocus">0</b><span id="golfFocusBonus">+0% ACCURACY</span>
+            </div>
+          </div>
+          <div class="score-cluster">
+            <div class="score-big" id="scoreToPar">E</div>
+            <div class="score-meta"><span>THRU <b id="thru">0</b></span><span id="golfStrokes">SHOT 1</span><span id="vsVince" class="vs-vince">VS VINCE E</span><span id="golfAlignment" class="golf-alignment">NEUTRAL</span></div>
+            <div class="score-actions">
+              <button id="btnSkillsGolf" class="btn tiny">TALENTS</button>
+              <button id="btnRecoverGolf" class="btn tiny">RECOVER</button>
+              <button id="btnScorecard" class="btn tiny">CARD</button>
+              <button id="btnHelpGolf" class="btn tiny icon" aria-label="Course menu" title="Course menu: options, how to play, quit">?</button>
+            </div>
+          </div>
+        </div>
+
+        <button id="btnTouchFocus" class="touch-focus" type="button" aria-pressed="false" aria-label="Focus Shot"><small>FOCUS SHOT</small><b id="touchFocusText">0</b></button>
+
+        <div id="arcGaugeWrap" class="arc-gauge-wrap" aria-label="Swing gauge">
+          <div id="arcAimBeam" class="arc-aim-beam"></div>
+          <svg id="arcGaugeSvg" class="arc-gauge-svg" viewBox="0 0 480 200" width="480" height="200">
+            <defs>
+              <!-- Power ramp: starts green at 0%, runs through lime and amber, and turns red at full power. -->
+              <linearGradient id="arcPowerGrad" gradientUnits="userSpaceOnUse" x1="40" y1="110" x2="440" y2="110">
+                <stop offset="0%" stop-color="#2fd46a" />
+                <stop offset="14%" stop-color="#5fe05a" />
+                <stop offset="30%" stop-color="#a8e03f" />
+                <stop offset="44%" stop-color="#f4d63a" />
+                <stop offset="58%" stop-color="#ff9f2c" />
+                <stop offset="72%" stop-color="#ff6426" />
+                <stop offset="86%" stop-color="#f0301f" />
+                <stop offset="100%" stop-color="#c8141c" />
+              </linearGradient>
+              <!-- Static sweet-zone band: red at the start, through amber and green, ending yellow at the ideal mark. -->
+              <linearGradient id="arcZoneGrad" gradientUnits="userSpaceOnUse" x1="60" y1="150" x2="240" y2="36">
+                <stop offset="0%" stop-color="#d9361e" />
+                <stop offset="15%" stop-color="#ff7d22" />
+                <stop offset="32%" stop-color="#ffc532" />
+                <stop offset="50%" stop-color="#f2e34a" />
+                <stop offset="68%" stop-color="#8fdb4f" />
+                <stop offset="86%" stop-color="#3ece68" />
+                <stop offset="100%" stop-color="#efe24a" />
+              </linearGradient>
+              <radialGradient id="arcCoreGlow" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#ffffff" stop-opacity="0.55" />
+                <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+              </radialGradient>
+              <filter id="arcNeedleGlow" x="-120%" y="-60%" width="340%" height="220%">
+                <feGaussianBlur stdDeviation="4.2" result="blur" />
+                <feMerge>
+                  <feMergeNode in="blur" />
+                  <feMergeNode in="blur" />
+                  <feMergeNode in="SourceGraphic" />
+                </feMerge>
+              </filter>
+              <!-- Six-bay band with angled end caps (outer -63.8..+63.8deg, inner -68.2..+68.2deg) -->
+              <clipPath id="arcBandClip">
+                <path d="M 64.14 145.46 A 196 196 0 0 1 415.86 145.46 L 384.84 174.07 A 156 156 0 0 0 95.16 174.07 Z" />
+              </clipPath>
+            </defs>
+            <!-- Top-centre marker: white downward triangle outside the arc -->
+            <polygon id="arcStrikeMark" points="226,12 254,12 240,31" fill="#ffffff" />
+            <!-- Unfilled band: translucent grey, six bays split by white dividers -->
+            <path
+              class="arc-track"
+              style="fill: rgba(150,166,174,0.58)"
+              d="M 64.14 145.46 A 196 196 0 0 1 415.86 145.46 L 384.84 174.07 A 156 156 0 0 0 95.16 174.07 Z"
+            />
+            <!-- Sweet-spot glow band around the centre bay (ideal strike line) -->
+            <path class="arc-sweet-band" d="M 205.5 38.4 A 196 196 0 0 1 274.5 38.4 L 269.6 77.7 A 156 156 0 0 0 210.4 77.7 Z" />
+            <!-- Active gradient fill (annulus path written by hud.ts), clipped to the angled band -->
+            <g clip-path="url(#arcBandClip)">
+              <path id="arcZonePath" class="arc-zone" d="M 60.96 152.28 A 196 196 0 0 1 240.00 36.00 L 240.00 76.00 A 156 156 0 0 0 97.50 168.55 Z" fill="url(#arcZoneGrad)" />
+              <path id="arcFillPath" class="arc-fill" d="" fill="url(#arcPowerGrad)" />
+              <!-- 5 internal radial dividers = 6 equal 22-degree bays -->
+              <g class="arc-dividers" stroke="rgba(255,255,255,0.92)" stroke-width="2.6">
+                <line x1="131.63" y1="119.78" x2="103.85" y2="91.01" />
+                <line x1="181.56" y1="87.36" x2="166.58" y2="50.27" />
+                <line x1="240.00" y1="76.00" x2="240.00" y2="36.00" />
+                <line x1="298.44" y1="87.36" x2="313.42" y2="50.27" />
+                <line x1="348.37" y1="119.78" x2="376.15" y2="91.01" />
+              </g>
+            </g>
+            <!-- Crisp white outer and inner strokes with angled end caps -->
+            <path
+              class="arc-border"
+              d="M 64.14 145.46 A 196 196 0 0 1 415.86 145.46 L 384.84 174.07 A 156 156 0 0 0 95.16 174.07 Z"
+              fill="none"
+              stroke="#ffffff"
+              stroke-width="3.4"
+              stroke-linejoin="round"
+            />
+            <!-- Optional putting ideal-speed marker -->
+            <g id="arcPuttTick" class="hidden" transform="rotate(0 240 232)">
+              <line x1="240" y1="29" x2="240" y2="77" stroke="#8EC9E2" stroke-width="3.2" stroke-linecap="round" />
+              <polygon points="240,15 246,23 240,31 234,23" fill="#8EC9E2" stroke="#ffffff" stroke-width="1.2" />
+            </g>
+            <!-- Current-power pointer: yellow line with orange glow across the band + yellow triangle under the inner edge -->
+            <g id="arcNeedleGroup" transform="rotate(-66 240 232)">
+              <line
+                x1="240" y1="33" x2="240" y2="79"
+                stroke="#FF8A1C" stroke-width="12" stroke-linecap="round" opacity="0.85"
+                filter="url(#arcNeedleGlow)"
+              />
+              <line
+                x1="240" y1="34" x2="240" y2="78"
+                stroke="#FFE34A" stroke-width="5.6" stroke-linecap="round"
+              />
+              <polygon
+                points="240,81 225,105 255,105"
+                fill="#F7D84B" stroke="#F09B16" stroke-width="1.6" stroke-linejoin="round"
+              />
+            </g>
+          </svg>
+          <div class="arc-power-readout"><b id="arcPowerPct">0%</b><span id="arcSweetLabel">SWEET SPOT</span><span id="arcPumpPct" class="arc-pump-pct"></span></div>
+          <div class="arc-scale"><span>0</span><span>50</span><span>100</span></div>
+        </div>
+
+        <div id="silkBar" class="silk-bar hidden" role="group" aria-label="Silk swing abilities">
+          <button id="btnSilkSurge" class="silk-btn tone-silk" type="button"><kbd>U</kbd><span><b>Silk Surge</b><small>READY · +25% ONCE PER HOLE</small></span></button>
+          <button id="btnSilkPump" class="silk-btn tone-silk hidden" type="button"><kbd>P</kbd><span><b>Pump</b><small>SPAM IN BACKSWING · +0.0% / +10%</small></span></button>
+        </div>
+
+        <div class="caddie-strip"><span class="caddie-label">CADDIE</span><span id="caddieNote">Driver leaves 133 yd</span><span id="shotCount" class="shot-count"></span></div>
+
+        <div id="spinCard" class="spin-card" aria-label="Ball flight">
+          <div class="spin-title">BALL CONTROL <span id="spinDir">STRAIGHT</span></div>
+          <div class="spin-live"><b id="spinDist">0</b><small>YDS CARRIED</small><span id="spinToPin">0 YD TO PIN</span></div>
+          <div class="spin-guide"><i id="spinTilt"></i></div>
+          <div class="spin-foot"><span>A / D CURVE</span><b id="spinValue">0 RPM</b><span>S BITE · W KNUCKLE</span></div>
+        </div>
+
+        <div id="puttWindow" class="putt-window" aria-hidden="true" aria-label="Putting window">
+          <div class="putt-head"><span><i></i>PUTTING WINDOW</span><b>±15 FT</b></div>
+          <canvas id="puttCanvas" width="400" height="400"></canvas>
+          <div class="putt-foot"><span id="puttDist">0.0 FT TO CUP</span><span id="puttSlope">SLOPE 0.0%</span></div>
+        </div>
+
+        <aside class="map-panel">
+          <div class="map-head"><span>HOLE <b id="mapHole">1</b></span><span id="golfHoleName">First Light</span></div>
+          <canvas id="map" width="260" height="380"></canvas>
+        </aside>
+
+        <div id="lastShotCard" class="last-shot"><small>LAST SHOT</small><b id="lastShot">—</b></div>
+
+        <footer class="golf-bottom">
+          <div class="club-card">
+            <div class="club-head"><small id="autoTag" class="tag">AUTO</small><span id="aimText">AIM CENTER</span></div>
+            <div class="club-main">
+              <b id="clubShort">D</b>
+              <div class="club-copy">
+                <span id="clubName">Driver</span>
+                <div class="club-stats">
+                  <span><b id="carryVal">220</b><small>CARRY</small></span>
+                  <span><b id="totalVal">240</b><small>EST. TOTAL</small></span>
+                </div>
+              </div>
+            </div>
+            <div class="club-hint">
+              <button id="btnClubPrev" class="club-step" type="button" title="Previous club">‹</button>
+              <div id="shotTypeRow" class="shot-type-row" role="group" aria-label="Shot type">
+                <button type="button" class="shot-type-btn active" data-shot-type="full" aria-pressed="true" title="Full Swing (1): stock full-power strike"><kbd>1</kbd>FULL</button>
+                <button type="button" class="shot-type-btn" data-shot-type="chip" aria-pressed="false" title="Chip (2): low runner for the fringe and short grass"><kbd>2</kbd>CHIP</button>
+                <button type="button" class="shot-type-btn" data-shot-type="pitch" aria-pressed="false" title="Pitch (3): controlled wedge that lands softly"><kbd>3</kbd>PITCH</button>
+                <button type="button" class="shot-type-btn" data-shot-type="flop" aria-pressed="false" title="Flop (4): high, steep shot that stops fast"><kbd>4</kbd>FLOP</button>
+                <button type="button" class="shot-type-btn" data-shot-type="punch" aria-pressed="false" title="Punch (5): low runner under wind and trees"><kbd>5</kbd>PUNCH</button>
+              </div>
+              <button id="btnClubNext" class="club-step" type="button" title="Next club">›</button>
+            </div>
+          </div>
+          <div class="swing-block">
+            <div id="swingHint" class="swing-hint">DRAG RMB OR ←/→ TO AIM · HOLD LMB OR SPACE TO SWING</div>
+          </div>
+          <div class="shot-block">
+            <div class="shot-head"><small id="shotClubLabel">LAST SHOT</small><div class="lie-chip" id="lieVal">TEE</div></div>
+            <div class="dist"><b id="distVal">—</b><span>YDS<br>DRIVEN</span></div>
+            <div class="pin-line"><b id="pinDistVal">373</b><small id="pinDistUnit">YARDS TO PIN</small></div>
+          </div>
+        </footer>
+      </section>
+    </div>
+
+    <div id="start" class="screen start-screen">
+      <div class="hub-scrim" aria-hidden="true"></div>
+      <main class="hub-shell" id="tourAtlas">
+        <header class="hub-top">
+          <div class="hub-brand">
+            <span class="hub-brand-mark" aria-hidden="true"><i></i><b></b></span>
+            <div><strong>SPACE TOUR GOLF</strong><small>SOLAR MAYHEM · CHAMPIONSHIP CONSOLE</small></div>
+          </div>
+          <div class="hub-top-mid">
+            <span class="hub-studio" title="A DAFE Productions game"><img src="./brand/dafe-mark.svg" alt="" width="16" height="16" /><span>DAFE <b>PRODUCTIONS</b></span></span>
+            <span class="hub-top-sep">/</span>
+            <span class="hub-live"><i></i> LIVE 3D COURSE FEED</span>
+            <span class="hub-top-sep">/</span>
+            <span id="hubTabLabel">COMMAND DECK</span>
+            <span class="hub-top-sep">/</span>
+            <span id="hubWeather">BREEZY · 7 MPH</span>
+            <span id="hubDevChip" class="hub-dev-chip hidden">DEVELOPER MODE · ALL UNLOCKED</span>
+          </div>
+          <div class="hub-tour">
+            <div class="hub-tour-copy"><span>TOUR PROGRESS</span><b id="hubProgressCount">0 / 15</b></div>
+            <div class="hub-progress"><i id="hubProgressFill"></i></div>
+          </div>
+        </header>
+
+        <nav class="hub-rail" aria-label="Championship sections">
+          <button class="rail-btn" type="button" data-tab="home" aria-pressed="true">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><ellipse cx="12" cy="12" rx="9.5" ry="4.2" transform="rotate(-28 12 12)"/><circle cx="19" cy="8" r="1.3"/></svg>
+            <b>Home</b><span class="rail-bar"></span>
+          </button>
+          <button class="rail-btn" type="button" data-tab="courses" aria-pressed="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="6.5"/><path d="M5.5 12h13M12 5.5c2.4 2 3.4 4.2 3.4 6.5s-1 4.5-3.4 6.5c-2.4-2-3.4-4.2-3.4-6.5s1-4.5 3.4-6.5Z"/></svg>
+            <b>Courses</b><span class="rail-bar"></span>
+          </button>
+          <button class="rail-btn" type="button" data-tab="golfers" aria-pressed="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.4"/><path d="M5 20c.6-4.3 3.2-6.4 7-6.4s6.4 2.1 7 6.4"/><path d="M18.5 4.5l2 2"/></svg>
+            <b>Golfers</b><span class="rail-bar"></span>
+          </button>
+          <button class="rail-btn" type="button" data-tab="career" aria-pressed="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4h8v4a4 4 0 0 1-8 0V4Z"/><path d="M8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4"/><path d="M12 12v5M8 20h8M9 17h6"/></svg>
+            <b>Career</b><span class="rail-bar"></span>
+          </button>
+          <button class="rail-btn" type="button" data-tab="options" aria-pressed="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M17 7h3M4 17h3M11 17h9M4 12h3M11 12h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/><circle cx="15" cy="12" r="2"/></svg>
+            <b>Tune</b><span class="rail-bar"></span>
+          </button>
+          <div class="rail-foot" aria-hidden="true"><span>ST</span><small>26</small></div>
+        </nav>
+
+        <div class="hub-stage">
+          <!-- HOME -->
+          <section class="hub-pane pane-home active" data-pane="home" aria-label="Command deck">
+            <div class="home-copy">
+              <div class="pane-index">COMMAND DECK <i></i> SEASON 2026</div>
+              <h1 class="hub-title">
+                <span class="title-space">Interplanetary Golf Championship</span>
+                <span class="title-tour">Space Tour Golf:</span>
+                <em data-text="Solar Mayhem">Solar Mayhem</em>
+              </h1>
+              <p class="hub-lede">Fifteen courses across eight worlds. One rival who refuses to stay behind. Choose from 21 Golfers, including eight alien species, then step onto the first tee.</p>
+              <div class="home-actions">
+                <button class="hub-btn solid" type="button" data-goto="courses">Explore the courses <span>↗</span></button>
+                <button class="hub-btn ghost" type="button" data-goto="golfers">Choose your Golfer <span>→</span></button>
+              </div>
+              <div class="home-metrics">
+                <div><b>15</b><span>Venues</span></div>
+                <div><b>08</b><span>Worlds</span></div>
+                <div><b>09</b><span>Holes each</span></div>
+                <div><b id="homeGolferCount">21</b><span>Golfers</span></div>
+              </div>
+            </div>
+
+            <div class="home-viewport" aria-hidden="true">
+              <div class="viewport-ticks"></div>
+              <div class="viewport-ring ring-a"></div>
+              <div class="viewport-ring ring-b"></div>
+              <div class="viewport-brackets"><i></i><i></i><i></i><i></i></div>
+              <div class="viewport-cross"></div>
+              <div class="viewport-tag vt-tl"><span class="vt-dot"></span> SELECTED COURSE BACKDROP <b>LIVE</b></div>
+              <div class="viewport-tag vt-tr"><span id="homeWorldTag">EARTH · 35.60°N</span></div>
+              <div class="viewport-tag vt-bl">GRAVITY LENS <b>ONLINE</b><br><span>Move the pointer to bend the course.</span></div>
+              <div class="viewport-tag vt-br"><span>WELL FORCE</span><b id="lensReadout">0.00 G</b></div>
+              <div class="viewport-hint"><i></i> PRESS AND HOLD TO CHARGE GRAVITY · RELEASE TO RIP THE VIEW</div>
+            </div>
+
+            <article class="home-feature glass-card">
+              <div class="feature-art"><canvas id="homePreview" width="480" height="270"></canvas><span class="art-badge">NEXT STOP</span></div>
+              <div class="feature-body">
+                <small id="homeCourseWorld">EARTH / BLUE RIDGE</small>
+                <h3 id="homeCourseName">Dawn Ridge Golf Club</h3>
+                <p id="homeCourseFeature"></p>
+                <div class="feature-meta">
+                  <span>HOLES <b id="homeCourseHoles">9</b></span>
+                  <span>PAR <b id="homeCoursePar">36</b></span>
+                  <span>HAZARD <b id="homeCourseHazard">Water</b></span>
+                </div>
+              </div>
+              <button class="feature-link" type="button" data-goto="courses" aria-label="Open course file">↗</button>
+            </article>
+          </section>
+
+          <!-- COURSES: the live orrery and world dossier on top, the course atlas below -->
+          <section class="hub-pane pane-courses" data-pane="courses" aria-label="Courses">
+            <div class="pane-head">
+              <div><div class="pane-index">COURSES <i></i> 15 STOPS · 8 WORLDS</div><h2>Eight worlds. <em>One long tour.</em></h2></div>
+              <p>Every stop has its own sky, ground, weather and hazard. Pick a world to open its dossier, then choose a course.</p>
+            </div>
+            <div class="courses-layout">
+              <div class="courses-top">
+                <div class="orrery-card glass-card">
+                  <div class="orrery-stage" id="orreryStage">
+                    <canvas id="orreryCanvas" class="orrery-canvas" role="img" aria-label="Live 3D orrery of the eight tour worlds. Drag to orbit, scroll to zoom, click a world to open its file."></canvas>
+                    <div id="solarLabels" class="solar-labels" aria-label="World and course labels"></div>
+                    <div class="orrery-vignette" aria-hidden="true"></div>
+                    <div class="orrery-hud">
+                      <div class="orrery-title"><span class="live-dot"></span><div><b id="orreryMode">SYSTEM VIEW</b><small id="orreryCaption">LIVE ORRERY · REAL PLANET IMAGERY</small></div></div>
+                      <div class="orrery-controls" role="group" aria-label="Orrery camera">
+                        <button type="button" id="orrerySystem" class="orrery-pill" title="Return to the whole system">SYSTEM</button>
+                        <button type="button" id="orreryZoomIn" title="Zoom in" aria-label="Zoom in">+</button>
+                        <button type="button" id="orreryZoomOut" title="Zoom out" aria-label="Zoom out">−</button>
+                        <button type="button" id="orreryReset" title="Reset camera" aria-label="Reset camera">⌖</button>
+                      </div>
+                    </div>
+                    <div class="orrery-credit">NASA / JPL · USGS mission mosaics</div>
+                  </div>
+                  <div class="orrery-rail" id="worldNodes" role="group" aria-label="Filter by world"></div>
+                  <div class="orrery-foot"><span>DRAG TO ORBIT</span><i></i><span>SCROLL TO ZOOM</span><i></i><span>CLICK A WORLD OR MOON TO FLY</span></div>
+                </div>
+                <aside id="worldDossier" class="world-dossier glass-card" aria-live="polite"></aside>
+              </div>
+
+              <div class="courses-bottom">
+                <div class="course-browser">
+                  <div class="course-browser-head"><span>TOUR STOPS</span><b id="courseCountLabel">15 VENUES</b></div>
+                  <div id="courseFilterChips" class="course-filters" aria-label="Filter courses by world"></div>
+                  <div id="courseGrid" class="course-grid" role="list"></div>
+                </div>
+                <aside class="course-file glass-card" aria-live="polite">
+                  <div class="file-hero">
+                    <div class="globe-well"><canvas id="atlasGlobe" width="300" height="300" role="img"></canvas><span id="atlasCoordinates"></span></div>
+                    <div class="file-title">
+                      <span id="atlasLocation" class="eyebrow"></span>
+                      <h3 id="atlasName"></h3>
+                      <div id="courseStats" class="file-pills"></div>
+                    </div>
+                  </div>
+                  <div class="file-preview"><canvas id="coursePreview" width="720" height="360"></canvas><span class="file-preview-tag">COURSE FILE · VISUAL SURVEY</span></div>
+                  <p id="atlasFeature" class="file-desc"></p>
+                  <dl class="file-facts">
+                    <div><dt>Clubhouse</dt><dd id="atlasClubhouse"></dd></div>
+                    <div><dt>Gallery</dt><dd id="atlasGallery"></dd></div>
+                    <div><dt>Wildlife</dt><dd id="atlasWildlife"></dd></div>
+                  </dl>
+                  <div class="file-holes-head"><span>THE CARD</span><small>9 HOLES</small></div>
+                  <ol id="courseHoles" class="file-holes"></ol>
+                  <button id="btnCoursePlay" class="hub-btn solid wide" type="button">Begin championship here <span>↗</span></button>
+                </aside>
+              </div>
+            </div>
+          </section>
+
+          <!-- GOLFERS -->
+          <section class="hub-pane pane-golfers" data-pane="golfers" aria-label="Golfers">
+            <div class="pane-head">
+              <div><div class="pane-index">GOLFERS <i></i> 21 GOLFERS · 8 ALIEN SPECIES</div><h2>Pick the swing. <em>Then own it.</em></h2></div>
+              <p>Each Golfer changes your real power, accuracy, spin, putting, recovery and Presence for the whole round.</p>
+            </div>
+            <select id="atlasOutfit" class="visually-hidden" tabindex="-1" aria-hidden="true">
+              <option value="clubhouse">Signature kit</option><option value="alpine">Alpine knit</option><option value="links">Links visor</option><option value="orbital">Orbital shell</option>
+            </select>
+            <div class="golfers-layout">
+              <div id="golferGrid" class="golfer-grid" role="list"></div>
+              <aside id="golferFile" class="golfer-file glass-card" aria-live="polite"></aside>
+            </div>
+          </section>
+
+          <!-- CAREER -->
+          <section class="hub-pane pane-career" data-pane="career" aria-label="Career office">
+            <div id="careerRoot" class="career-root"></div>
+          </section>
+
+          <!-- OPTIONS -->
+          <section class="hub-pane pane-options" data-pane="options" aria-label="Options">
+            <div class="pane-head">
+              <div><div class="pane-index">OBSERVATORY TUNING <i></i> SAVED LOCALLY</div><h2>Tune the <em>observatory.</em></h2></div>
+              <p>Graphics, glass, colour and motion for the tour hub and in-round HUD. They save to this browser and apply immediately.</p>
+            </div>
+            <div class="options-layout">
+              <section class="option-card glass-card option-graphics">
+                <div class="option-head"><span class="option-ico">◈</span><div><h3>Graphics quality</h3><p>Richer light and sky at every setting. Pick the load your device can hold.</p></div></div>
+                <div class="quality-picker" id="optGraphics" role="radiogroup" aria-label="Graphics quality">
+                  <button type="button" class="quality-choice" data-graphics="low" role="radio" aria-checked="false"><b>Low</b><small>Phones · lightest load</small></button>
+                  <button type="button" class="quality-choice" data-graphics="medium" role="radio" aria-checked="false"><b>Mid</b><small>Tablets · balanced</small></button>
+                  <button type="button" class="quality-choice" data-graphics="high" role="radio" aria-checked="false"><b>High</b><small>Desktop · full detail</small></button>
+                </div>
+                <p class="option-note" id="optGraphicsNote">High: Full grass, tree and weather density, the strongest cloud, star and aurora detail, crisper shadows and the widest glow. Weather, sky and glow apply at once; scenery density changes on the next hole while a round is live.</p>
+              </section>
+
+              <section class="option-card glass-card">
+                <div class="option-head"><span class="option-ico">◉</span><div><h3>Gravity lens</h3><p>The foreground toy. Bend the live course behind the hub.</p></div></div>
+                <label class="toggle-row"><span><b>Gravity lens</b><small>Warp the live background around the pointer</small></span><input id="optLensEnabled" type="checkbox"><i class="switch"></i></label>
+                <label class="range-row"><span><b>Lens strength</b><output id="optLensIntensityOut">0.85</output></span><input id="optLensIntensity" type="range" min="0.2" max="1.5" step="0.05" value="0.85"></label>
+                <label class="range-row"><span><b>Well radius</b><output id="optLensRadiusOut">0.13</output></span><input id="optLensRadius" type="range" min="0.07" max="0.22" step="0.005" value="0.13"></label>
+                <p class="option-note">Move the pointer over the hub to pull the well. Hold the pointer down to charge it, then release to send a ripple through the course.</p>
+              </section>
+
+              <section class="option-card glass-card">
+                <div class="option-head"><span class="option-ico">✦</span><div><h3>Interface</h3><p>Glass, colour and motion for every panel.</p></div></div>
+                <label class="range-row"><span><b>Panel opacity</b><output id="optGlassOut">0.70</output></span><input id="optGlass" type="range" min="0.45" max="0.96" step="0.01" value="0.7"></label>
+                <div class="accent-row"><span><b>Signature colour</b><small>Buttons, rails and focus marks</small></span><div id="accentSwatches" class="accent-swatches" role="group" aria-label="Signature colour">
+                  <button type="button" class="accent-swatch" data-accent="#e4c484" style="--sw:#e4c484" aria-label="Championship gold"></button>
+                  <button type="button" class="accent-swatch" data-accent="#7de3ff" style="--sw:#7de3ff" aria-label="Ion cyan"></button>
+                  <button type="button" class="accent-swatch" data-accent="#9be27a" style="--sw:#9be27a" aria-label="Fairway lime"></button>
+                  <button type="button" class="accent-swatch" data-accent="#ff8d6b" style="--sw:#ff8d6b" aria-label="Solar coral"></button>
+                </div></div>
+                <label class="toggle-row"><span><b>Soften motion</b><small>Calmer interface motion and a gentler lens</small></span><input id="optReducedMotion" type="checkbox"><i class="switch"></i></label>
+                <label class="toggle-row"><span><b>High contrast</b><small>Darker glass, brighter borders and text</small></span><input id="optHighContrast" type="checkbox"><i class="switch"></i></label>
+                <label class="toggle-row"><span><b>Mature language</b><small>On: foul-mouthed dialog. Off: family-friendly dialog</small></span><input id="optProfanity" type="checkbox"><i class="switch"></i></label>
+              </section>
+
+              <section class="option-card glass-card">
+                <div class="option-head"><span class="option-ico">▤</span><div><h3>In-round HUD</h3><p>Keep the play view loud or quiet.</p></div></div>
+                <label class="toggle-row"><span><b>Show control hints</b><small>Key reminders under the HUD and in panels</small></span><input id="optHints" type="checkbox" checked><i class="switch"></i></label>
+                <label class="toggle-row"><span><b>Minimal HUD</b><small>Hide caddie strip, last-shot card and club keyboard hints</small></span><input id="optHudMinimal" type="checkbox"><i class="switch"></i></label>
+                <div class="option-links">
+                  <button id="btnSkillsStart" class="hub-btn ghost" type="button">Talent trees <span>↗</span></button>
+                  <button id="btnHelpStart" class="hub-btn ghost" type="button">Field manual <span>↗</span></button>
+                </div>
+              </section>
+
+              <section class="option-card glass-card option-dev">
+                <div class="option-head"><span class="option-ico">⚙</span><div><h3>Developer mode</h3><p>Test every world and talent without the unlock ladder.</p></div></div>
+                <label class="toggle-row"><span><b>Developer mode</b><small>Unlock every world and all talents. Turn it off for normal play.</small></span><input id="optDeveloperMode" type="checkbox"><i class="switch"></i></label>
+                <p class="option-note">On: every course opens at once and every talent tree is maxed for testing. Off: courses unlock in tour order, and picking a locked world shows the steps to open it.</p>
+              </section>
+
+              <section class="option-card glass-card option-about">
+                <div class="option-head"><span class="option-ico">⌁</span><div><h3>How the lens works</h3><p>A live shader, not a video or a fake overlay.</p></div></div>
+                <p>The hub sits over the real 3D course. Each frame, the closing render pass bends the pixels near your pointer toward a gravity well, twists them, cools the core and lights the rim. Holding adds mass. Letting go sends an expanding wave across the image.</p>
+                <div class="about-readout"><span>LIVE FORCE</span><b id="optionLensForce">STANDBY</b><small>Open the Home or Courses tab to watch the course react.</small></div>
+                <button id="btnResetOptions" class="hub-btn ghost" type="button">Reset all tuning <span>↺</span></button>
+              </section>
+            </div>
+          </section>
+        </div>
+
+        <footer class="hub-dock glass-dock">
+          <div class="dock-course">
+            <small>ROUND SETUP <i></i> <span id="dockWorld">EARTH</span></small>
+            <b id="dockCourse">Dawn Ridge Golf Club</b>
+            <span id="dockLocation">Blue Ridge · North Carolina</span>
+          </div>
+          <div class="dock-golfer">
+            <div class="dock-avatar" id="dockAvatar"></div>
+            <div><small>GOLFER</small><b id="dockGolfer">Alex Vale</b><span id="dockArchetype">The Architect</span></div>
+          </div>
+          <div class="dock-status"><span class="dock-status-dot"></span><span id="startStatus">Mapping the first fairway…</span></div>
+          <button id="btnBegin" class="hub-launch" type="button" disabled>
+            <span class="launch-copy"><small>BEGIN CHAMPIONSHIP</small><b id="dockCta">Play Dawn Ridge</b></span>
+            <i class="launch-arrow" aria-hidden="true">↗</i>
+          </button>
+        </footer>
+      </main>
+    </div>
+
+    <div id="gravityReticle" class="gravity-reticle" aria-hidden="true"><i></i><span>HOLD TO BEND</span></div>
+
+    <div id="loading" class="screen loading-screen">
+      <div class="loading-mark" aria-hidden="true">
+        <span class="loading-ball"><i class="ball-dimple"></i><i class="ball-shade"></i><i class="ball-shine"></i></span>
+      </div>
+      <div class="loading-title">Space Tour Golf: Solar Mayhem</div>
+      <div class="loading-bar"><i></i></div>
+      <div id="loadingText" class="loading-text">Rolling the greens…</div>
+      <div class="loading-brand"><img src="./brand/dafe-mark.svg" alt="" width="20" height="20" /><span>A <b>DAFE PRODUCTIONS</b> GAME</span></div>
+    </div>
+
+    <div id="toast" class="toast"></div>
+    <div id="fade" class="fade">
+      <div id="arrival" class="arrival hidden">
+        <div class="arrival-orbit" aria-hidden="true"><i class="orbit-a"></i><i class="orbit-b"></i><i class="orbit-c"></i><b></b><span></span></div>
+        <div class="arrival-copy">
+          <span class="arrival-eyebrow">INTERPLANETARY TRANSIT · DESCENT LOCK</span>
+          <span id="arrivalBody" class="arrival-body"></span>
+          <strong id="arrivalName"></strong>
+          <small id="arrivalLocation"></small>
+          <div class="arrival-rail" aria-hidden="true"><i></i></div>
+          <span class="arrival-meta">ATMOSPHERIC ENTRY · TELEMETRY NOMINAL · ST-26</span>
+        </div>
+      </div>
+    </div>
+
+    <div id="holeCard" class="hole-card hidden">
+      <div class="hole-card-glow" aria-hidden="true"></div>
+      <div class="hole-card-top"><span data-venue>DAWN RIDGE GOLF CLUB</span><em id="cardHoleArch">SIGNATURE HOLE</em></div>
+      <div class="hole-card-main">
+        <div class="hole-card-num"><span>HOLE</span><b class="hole-card-no" id="cardHoleNo">1</b></div>
+        <i class="hole-card-rule" aria-hidden="true"></i>
+        <div class="hole-card-copy">
+          <div class="hole-card-name" id="cardHoleName">First Light</div>
+          <div class="hole-card-meta" id="cardHoleMeta">PAR 4 · 373 YARDS</div>
+          <div class="hole-card-sig" id="cardHoleSig"></div>
+        </div>
+      </div>
+    </div>
+
+    <div id="resultCard" class="result-card hidden">
+      <div class="result-glow" aria-hidden="true"></div>
+      <div class="result-eyebrow" id="resultHole">HOLE 1 · PAR 4</div>
+      <div class="result-title" id="resultTitle">BIRDIE</div>
+      <div class="result-rule" aria-hidden="true"></div>
+      <div class="result-line"><b id="resultStrokes">3 SHOTS</b><span id="resultDiff">−1 TO PAR</span></div>
+      <button id="btnNext" class="btn gold">WALK TO NEXT TEE</button>
+    </div>
+
+    <div id="scorecard" class="modal hidden">
+      <div class="modal-card scorecard-card">
+        <div class="modal-head">
+          <div><div class="eyebrow" data-venue>DAWN RIDGE GOLF CLUB</div><h2>CHAMPIONSHIP CARD</h2></div>
+          <button id="btnCardClose" class="btn tiny ghost">CLOSE</button>
+        </div>
+        <h3 id="finalTitle" class="final-title hidden">ROUND COMPLETE</h3>
+        <div class="score-head"><span>HOLE</span><span>PAR</span><span>YDS</span><span>SCORE</span><span>+/-</span><span>VINCE</span></div>
+        <div id="scoreBody" class="score-body"></div>
+        <div class="score-foot">
+          <span>PAR <b id="scPar">36</b></span>
+          <span>STROKES <b id="scStrokes">0</b></span>
+          <span>YOU <b id="scTotal">E</b></span>
+          <span>VINCE <b id="scRivalTotal">E</b></span>
+        </div>
+        <div id="finalEnding" class="final-ending hidden">
+          <div class="eyebrow">CHAMPIONSHIP · FINAL VERDICT</div>
+          <h3 id="endingTitle"></h3>
+          <p id="endingSubtitle"></p>
+          <div id="endingBody"></div>
+        </div>
+        <div class="score-actions">
+          <button id="btnRestart" class="btn gold hidden">PLAY ANOTHER ROUND</button>
+          <button id="btnAtlas" class="btn ghost hidden">RETURN TO ATLAS</button>
+          <button id="btnFinalClose" class="btn ghost">BACK TO THE COURSE</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="helpModal" class="modal hidden">
+      <div class="modal-card help-card">
+        <div class="modal-head">
+          <div><div class="eyebrow" id="gameMenuEyebrow">COURSE MENU</div><h2 id="gameMenuTitle">HOW TO PLAY</h2></div>
+          <button id="btnHelpClose" class="btn tiny ghost" type="button">RESUME</button>
+        </div>
+        <div class="game-menu-tabs" role="tablist" aria-label="Course menu">
+          <button type="button" class="game-menu-tab" id="menuTabHelp" role="tab" aria-selected="true" aria-controls="gameMenuHelp" data-menu-tab="help">HOW TO PLAY</button>
+          <button type="button" class="game-menu-tab" id="menuTabOptions" role="tab" aria-selected="false" aria-controls="gameMenuOptions" data-menu-tab="options">OPTIONS</button>
+        </div>
+        <div class="game-menu-panel" id="gameMenuHelp" role="tabpanel" aria-labelledby="menuTabHelp" data-menu-panel="help">
+        <div class="help-grid">
+          <div>
+            <h4>THE STORY AND THE OPEN WORLD</h4>
+            <p>Each hole opens a championship chapter. Read Vince's provocation, then choose one of four answers: neutral, respectful, slightly disrespectful or extremely disrespectful. Every choice has its own reply and effect on the hole. Very Bad starts an automatic 2-on-1 brawl against Vince and Dex.</p>
+            <ul class="keys">
+              <li><kbd>W A S D</kbd> move · <kbd>SHIFT</kbd> sprint · <kbd>SPACE</kbd> jump</li>
+              <li><kbd>CLICK</kbd> attack · chain clicks to the Finisher (Wing Chun 5 hits, Taekwondo 4, Aikido 4, Drunken Fist 4). Holding a prop still swings the prop</li>
+              <li><kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> <kbd>4</kbd> or the style strip: Wing Chun, Taekwondo, Aikido, Drunken Fist. Every style has its own reach, speed, parry window and counter power</li>
+              <li><kbd>R</kbd> Focus: at 100 the gauge gives true Bullet Time (world at 16% speed, your attacks at 215% speed, bullets dodge themselves as you lean back and can be parried back). Spent before full (any Focus above zero) it gives Focus Rush: a short burst (longer with more Focus) that only raises attack speed and ground speed slightly. Press <kbd>R</kbd> again to cancel and keep the rest</li>
+              <li><kbd>SHIFT</kbd> tap while moving dodges punches and bullets (auto-lean in Bullet Time); <kbd>SPACE</kbd> jumps kicks and sweeps</li>
+              <li><kbd>HOLD LEFT + DRAG</kbd> turn the camera (it follows the mouse only while you hold the screen)</li>
+              <li><kbd>RIGHT MOUSE</kbd> guard: hold to block most damage, tap it just before a hit to parry and open a counter. Step out of red rings or jump them; Vince's wide bright-red ring is a heavy guard-break — dodge it. Tap <kbd>SHIFT</kbd> while moving to sidestep.</li>
+              <li><kbd>E</kbd> grab a loose prop (chair, cooler, bucket, sign, bag, putter, ball) · throw what you carry · use · carjack · tee off in the gold ring</li>
+              <li><kbd>G</kbd> grab or release a nearby person: carry them as a shield, swing them, or press <kbd>E</kbd> to hurl them</li>
+              <li><kbd>F</kbd> snatch a weapon out of a fan's or Vince's hand, or pull out a cart driver</li>
+              <li><kbd>Q</kbd>/<kbd>E</kbd> strafe left/right (hold <kbd>E</kbd>; tap <kbd>E</kbd> to use/throw) · <kbd>H</kbd> heckle · <kbd>M</kbd> scorecard</li>
+              <li><kbd>C</kbd> talent trees · <kbd>K</kbd> recovery room · <kbd>[</kbd> <kbd>]</kbd> weather</li>
+              <li>In a cart: <kbd>W</kbd> <kbd>S</kbd> gas and brake · <kbd>A</kbd> <kbd>D</kbd> steer · <kbd>SPACE</kbd> handbrake · <kbd>R</kbd> cart radio (on / next station / off)</li>
+              <li>Water: walk into a lake or river to wade, then swim. <kbd>SPACE</kbd> jumps in from the shore. NPCs and thrown objects splash and float too.</li>
+              <li>Your Golfer name, talent upgrades, recovery and Tour Championship titles are saved in this browser.</li>
+            </ul>
+          </div>
+          <div>
+            <h4>THE GOLF AND FOCUS</h4>
+            <p>Hold and drag the right mouse button to aim, or tap ← and →. Hold the left button (or Space) to charge, then release. Choose a club with ↑ ↓ or the wheel; the putting green automatically equips the putter.</p>
+            <p>Shot types: <kbd>1</kbd> Full, <kbd>2</kbd> Chip, <kbd>3</kbd> Pitch, <kbd>4</kbd> Flop, <kbd>5</kbd> Punch; <kbd>X</kbd> cycles them. Near the green the caddie starts you on a chip or pitch with a shorter, softer swing, so you do not have to overpower a full lob wedge.</p>
+            <p>Decisions never hand out flat swing boosts. Each choice sets the power-up drop plan for the Mayhem window. Knock down Vince, Dex, security or angry fans, or calm a fan with their weakness, and they drop a glowing power-up. Power Cores and Precision Chips bank power and accuracy for the hole; Focus Cells and Rage Embers fill your meters at once; Recovery Kits add a token. Collect drops during Mayhem, then tee off before the window closes.</p>
+            <p>Strain, hindrances and talents change your power, spread and putt assist. Focus is live accuracy: it tightens shots and helps putts. Press <kbd>T</kbd> before charging (or during aim) to arm a Focus Shot. Release inside the sweet spot to spend Focus and hit a pure strike with no dispersion and extra power.</p>
+            <p>In the air, <kbd>A</kbd> and <kbd>D</kbd> curve the spin, <kbd>S</kbd> adds bite, and <kbd>W</kbd> knuckles the ball. Rough cuts power and adds spread; sand needs a full wedge.</p>
+          </div>
+          <div>
+            <h4>THE BRAWL, STRAIN AND RECOVERY</h4>
+            <p>Very Bad decisions start a fight against Vince and Dex. On foot every fight uses the Focus gauge: build it with landed strikes, clean dodges, parries and blocks. At 100 Focus press R for true Bullet Time; spend any partial gauge early for Focus Rush (faster attacks, slightly faster feet; more Focus lasts longer). From 4 stars, security and police draw pistols: watch the red aim line, hold guard to block (tap guard to parry the shot back) or dodge. Fans, security, Vince and Dex are trained fighters too: they block, parry, sidestep and throw combos, but each one is a little weaker than you. Win for a skill point and a rattled rival. Lose and you wake up hindered: ball power, accuracy, Focus and max Health drop until you clear the hindrance.</p>
+            <p>Body, Composure and Reputation strain build from choices and brawls. Open Recovery with <kbd>K</kbd> and spend tokens on the physio table, quiet room or sponsor lounge. Talent trees (<kbd>C</kbd>) are the core of your career: earn XP on every hole, level up for skill points, unlock tiers by level and spend ranks in one tree to earn its Tree Mastery. Thunder, Silk, Maverick and Diplomat each shape how you swing, fight, recover and harvest power-ups.</p>
+          </div>
+          <div>
+            <h4>THE CLUBHOUSE</h4>
+            <p>Walk up the porch steps and through the open double doors. Inside are a lobby, bar with bottles and glassware, lounge with a trophy cabinet, fireplace and framed art, and a pro shop with displays. Every window, display, vase, lamp, TV and chair can be smashed. Staff and members work the bar, pro shop and lounge, and can be annoyed, barged or hit. The damage bill lands on your final ledger.</p>
+            <p>Walk into the gold ring at the tee and press <kbd>E</kbd> to lock your Rage and Focus and start the hole. After you hole out, the story continues at the next tee.</p>
+          </div>
+        </div>
+        <div class="help-grid help-touch">
+          <div>
+            <h4>MOVE AND LOOK</h4>
+            <p>Push the left stick to walk. Tap <kbd>RUN</kbd> to toggle sprint, and hold <kbd>JUMP</kbd> or tap it to hop over red rings and low shots.</p>
+            <p>Drag a finger anywhere on the world to look around.</p>
+            <p><kbd>CARD</kbd> opens the championship card. <kbd>TALENTS</kbd> opens your skill trees and <kbd>RECOVER</kbd> the recovery room.</p>
+          </div>
+          <div>
+            <h4>THE GOLF</h4>
+            <p>Drag the world left or right to slide the aim line. Use <kbd>CLUB +</kbd> and <kbd>CLUB −</kbd> to change club; the putting green equips the putter for you.</p>
+            <p>Tap <kbd>FULL</kbd>, <kbd>CHIP</kbd>, <kbd>PITCH</kbd>, <kbd>FLOP</kbd> or <kbd>PUNCH</kbd> on the club card to change shot type. Chip and punch run out low; pitch lands soft; flop goes high and stops fast.</p>
+            <p>Hold <kbd>SWING</kbd> to charge, then let go to strike. Tap <kbd>FOCUS SHOT</kbd> while aiming to arm it: release in the sweet spot to spend Focus for extra power and no spread.</p>
+            <p>In the air, push the stick left or right to curve the spin. Push it down for bite or up to knuckle the ball.</p>
+          </div>
+          <div>
+            <h4>THE BRAWL, STRAIN AND RECOVERY</h4>
+            <p>Hold <kbd>GUARD</kbd> to block, or tap it just before a hit to parry and open a counter. Step out of red rings or jump them.</p>
+            <p><kbd>GRAB</kbd> grabs or releases a nearby person. <kbd>USE</kbd> grabs a loose prop, throws what you carry, talks, opens a cart or tees off. <kbd>SWING</kbd> attacks. <kbd>STYLE</kbd> cycles Wing Chun, Taekwondo, Aikido and Drunken Fist; the bottom strip shows all four so you can tap one directly. <kbd>FOCUS</kbd> on the strip spends Focus: true Bullet Time at 100, Focus Rush with any Focus under 100. Tap it again to cancel and keep the rest.</p>
+            <p>Body, Composure and Reputation strain build from choices and brawls. Spend recovery tokens to patch up before the next hole.</p>
+          </div>
+          <div>
+            <h4>THE OPEN WORLD, CART AND CLUBHOUSE</h4>
+            <p>Stand in the gold ring at the tee and tap <kbd>USE</kbd> to lock your Rage and Focus and start the hole. After you hole out, the story continues at the next tee.</p>
+            <p>In a cart: the stick steers and drives, <kbd>BRAKE</kbd> stops, <kbd>USE</kbd> gets you in or out and <kbd>RADIO</kbd> works the stereo.</p>
+            <p>Water: walk in to wade, then swim; <kbd>JUMP</kbd> hops in from the shore. Everything you smash in the clubhouse lands on your final bill.</p>
+          </div>
+        </div>
+        </div>
+        <div class="game-menu-panel hidden" id="gameMenuOptions" role="tabpanel" aria-labelledby="menuTabOptions" data-menu-panel="options">
+          <div class="game-options">
+            <div class="game-quality">
+              <div class="game-quality-head"><span><b>Graphics quality</b><small>Richer light, sky and weather. Lighting and weather apply at once; terrain updates on the next hole.</small></span>
+                <div class="quality-picker compact" id="menuGraphics" role="radiogroup" aria-label="Graphics quality">
+                  <button type="button" class="quality-choice" data-graphics="low" role="radio" aria-checked="false"><b>Low</b></button>
+                  <button type="button" class="quality-choice" data-graphics="medium" role="radio" aria-checked="false"><b>Mid</b></button>
+                  <button type="button" class="quality-choice" data-graphics="high" role="radio" aria-checked="false"><b>High</b></button>
+                </div>
+              </div>
+              <p class="game-menu-note" id="menuGraphicsNote"></p>
+            </div>
+            <label class="toggle-row"><span><b>Show control hints</b><small>Key reminders under the HUD and in panels</small></span><input id="menuOptHints" type="checkbox" checked><i class="switch"></i></label>
+            <label class="toggle-row"><span><b>Minimal HUD</b><small>Hide caddie strip, last-shot card and club hints</small></span><input id="menuOptHudMinimal" type="checkbox"><i class="switch"></i></label>
+            <label class="toggle-row"><span><b>Soften motion</b><small>Calmer interface motion</small></span><input id="menuOptReducedMotion" type="checkbox"><i class="switch"></i></label>
+            <label class="toggle-row"><span><b>High contrast</b><small>Brighter panel borders and text</small></span><input id="menuOptHighContrast" type="checkbox"><i class="switch"></i></label>
+            <label class="toggle-row"><span><b>Mature language</b><small>On: foul-mouthed dialog. Off: family-friendly dialog</small></span><input id="menuOptProfanity" type="checkbox"><i class="switch"></i></label>
+          </div>
+          <p class="game-menu-note">Changes apply at once and save to this browser. More tuning lives in the hub's Tune tab.</p>
+        </div>
+        <div class="game-menu-foot">
+          <span class="dafe-lockup dafe-mini" role="img" aria-label="DAFE Productions"><img src="./brand/dafe-mark.svg" alt="" width="22" height="22" /><span><b>DAFE</b><small>PRODUCTIONS</small></span></span>
+          <span class="game-menu-note" id="quitGameNote">Quit game leaves this round and returns to the hub.</span>
+          <button id="btnQuitGame" class="btn ghost" type="button">QUIT GAME</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="lockModal" class="modal hidden">
+      <div class="modal-card lock-card">
+        <div class="modal-head">
+          <div><div class="eyebrow" id="lockEyebrow">LOCKED COURSE</div><h2 id="lockTitle">COLD-SIDE GOLF CLUB</h2></div>
+          <button id="btnLockClose" class="btn tiny ghost" type="button">CLOSE</button>
+        </div>
+        <p id="lockBlurb" class="lock-blurb"></p>
+        <ol id="lockSteps" class="lock-steps"></ol>
+        <div class="lock-actions">
+          <button id="btnLockTune" class="btn ghost" type="button">OPEN TUNE › DEVELOPER MODE</button>
+          <button id="btnLockOk" class="btn gold" type="button">GOT IT</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="dialogue" class="dialogue hidden">
+      <div class="dialogue-card">
+        <div class="dlg-glow" aria-hidden="true"></div>
+        <div class="dialogue-head"><span class="dlg-who" id="dlgWho">VINCE “VIPER” COLE</span><span class="dlg-live" id="dlgLive">ON THE TEE</span></div>
+        <p class="dlg-line" id="dlgLine"></p>
+        <div id="dlgOptions" class="dlg-options"></div>
+        <p id="dlgReply" class="dlg-reply hidden"></p>
+        <button id="btnDialogueClose" class="btn ghost hidden">WALK AWAY</button>
+        <div class="dlg-hint" id="dlgHint">PRESS 1 – 3 TO ANSWER</div>
+      </div>
+    </div>
+
+    <div id="busted" class="busted hidden">
+      <div class="busted-stamp">BUSTED</div>
+      <p>Security walked you back to the clubhouse. Your card is safe. Your reputation is not.</p>
+    </div>
+
+    <div id="storyModal" class="modal story-modal hidden">
+      <div class="modal-card story-card">
+        <aside class="story-art" aria-hidden="true">
+          <canvas id="storySceneArt" width="600" height="800"></canvas>
+          <div class="story-art-grade"></div>
+          <div class="story-art-top"><span id="storyArtChapter">CHAPTER I</span><em id="storyArtTag">EARTH · BLUE RIDGE</em></div>
+          <div class="story-art-frame" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+          <div class="story-art-caption">
+            <span class="story-art-kicker">CHAPTER KEY ART</span>
+            <b id="storyArtTitle">The Last Invitation</b>
+            <small id="storyArtWhere">DAWN RIDGE GOLF CLUB</small>
+          </div>
+        </aside>
+        <div class="story-content">
+          <div class="story-head">
+            <div class="story-head-left">
+              <span id="storyChapter" class="eyebrow">CHAPTER I</span>
+              <h2 id="storyTitle">The Last Invitation</h2>
+              <span id="storyWhere" class="story-where">THE DRIVE · FIRST LIGHT</span>
+            </div>
+            <div class="story-head-right">
+              <span id="storyKicker" class="story-kicker">THE DAWN RIDGE CHAMPIONSHIP</span>
+              <span id="storyStatus" class="story-status"></span>
+            </div>
+          </div>
+          <div class="story-body">
+            <p id="storyScene" class="story-scene"></p>
+            <div class="story-provoke">
+              <span class="story-who" id="storyWho">VINCE “VIPER” COLE</span>
+              <p id="storyProvoke" class="story-provoke-line"></p>
+              <p id="storyStance" class="story-stance"></p>
+            </div>
+            <div id="storyOptions" class="story-options"></div>
+            <div id="storyOutcome" class="story-outcome hidden">
+              <p id="outcomeReply" class="outcome-reply"></p>
+              <p id="outcomeText" class="outcome-text"></p>
+              <p id="outcomeFight" class="outcome-fight"></p>
+              <button id="btnStoryContinue" class="btn gold">TAKE THE TEE</button>
+            </div>
+          </div>
+          <div class="story-foot">
+            <span class="story-foot-brand"><i>ST</i> SPACE TOUR GOLF · SOLAR MAYHEM</span>
+            <span class="story-foot-studio"><img src="./brand/dafe-mark.svg" alt="" width="15" height="15" />DAFE PRODUCTIONS</span>
+            <div id="storyHint" class="story-hint">PRESS 1 – 4 TO CHOOSE YOUR ANSWER</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="fightModal" class="modal story-modal hidden">
+      <div class="modal-card story-card fight-result-card">
+        <div class="fight-emblem" aria-hidden="true"><span>YOU</span><i></i><b>VS</b><i></i><span>VIPER</span></div>
+        <div class="eyebrow" id="fightKicker">THE BRAWL</div>
+        <h2 id="fightTitle">FIGHT RESULT</h2>
+        <div class="fight-rule" aria-hidden="true"></div>
+        <div id="fightLines" class="fight-lines"></div>
+        <button id="btnFightContinue" class="btn gold">CONTINUE</button>
+      </div>
+    </div>
+
+    <div id="serviceModal" class="modal service-modal hidden">
+      <div class="modal-card service-card">
+        <div class="service-head">
+          <div>
+            <div class="eyebrow">CLUBHOUSE SERVICE</div>
+            <h2 id="serviceName">THE 19TH BAR</h2>
+            <p id="serviceTag"></p>
+          </div>
+          <div class="service-wallet"><small>WALLET</small><b id="serviceWallet">$0</b></div>
+        </div>
+        <div id="serviceItems" class="service-items"></div>
+        <div class="service-foot">
+          <span>Buy it and it lands in your hands. Swing with <kbd>CLICK</kbd>, throw with <kbd>E</kbd>.</span>
+          <button id="btnServiceClose" class="btn ghost" type="button">WALK AWAY</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="skillsModal" class="modal hidden">
+      <div class="modal-card skills-card">
+        <div class="modal-head">
+          <div><div class="eyebrow">TALENT TREES · CAREER BUILDS</div><h2>BUILD YOUR PLAYER</h2></div>
+          <div class="skills-head-right">
+            <span class="skill-golfer" id="skillGolfer">ALEX VALE</span>
+            <span class="skill-level">LV <b id="skillLevel">1</b> <em id="skillRank">Muni Qualifier</em></span>
+            <span class="skill-points">POINTS <b id="skillPoints">0</b></span>
+            <span class="skill-spent">SPENT <b id="skillSpent">0/70</b></span>
+            <button id="btnSkillsClose" class="btn tiny ghost">CLOSE</button>
+          </div>
+        </div>
+        <div class="skill-xp-row"><span id="skillXpText">0 / 60 XP to level 2</span><div class="skill-xp-bar"><i id="skillXpFill"></i></div></div>
+        <p class="skills-intro">Four trees built for your golfer: <b>Diplomat</b> (cast heals, heal over time, holy shields), <b>Thunder</b> (melee mastery), <b>Silk</b> (swing mastery) and <b>Maverick</b> (dialog decisions and wanted control). Every row opens as you invest points in that tree; the signature ability unlocks at 25 points and the capstone at 50. A build holds 70 points in total. Earn points from levels, brawl wins, takedowns and story choices.</p>
+        <div id="skillTrees" class="skill-trees"></div>
+        <div id="skillMsg" class="skills-msg"></div>
+      </div>
+    </div>
+
+    <div id="recoveryModal" class="modal hidden">
+      <div class="modal-card recovery-card">
+        <div class="modal-head">
+          <div><div class="eyebrow">RECOVERY ROOM</div><h2>PATCH UP</h2></div>
+          <button id="btnRecoveryClose" class="btn tiny ghost">CLOSE</button>
+        </div>
+        <div id="recoverySummary" class="recovery-summary"></div>
+        <div id="recoveryList" class="recovery-list"></div>
+        <div id="recoveryMsg" class="recovery-msg"></div>
+      </div>
+    </div>
+
+  </body>
+</html>

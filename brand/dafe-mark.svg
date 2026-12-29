@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-label="DAFE Productions">
+  <defs>
+    <linearGradient id="tile" x1="0.82" y1="0" x2="0.2" y2="1">
+      <stop offset="0" stop-color="#0d1413"/>
+      <stop offset="0.48" stop-color="#16231d"/>
+      <stop offset="1" stop-color="#3f5430"/>
+    </linearGradient>
+    <linearGradient id="letter" x1="0" y1="21.5" x2="0" y2="75" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f6fce8"/>
+      <stop offset="0.42" stop-color="#e8f9b9"/>
+      <stop offset="0.78" stop-color="#d9f78b"/>
+      <stop offset="1" stop-color="#c9f35c"/>
+    </linearGradient>
+    <radialGradient id="warm" cx="0.28" cy="1" r="0.72">
+      <stop offset="0" stop-color="#7fa048" stop-opacity="0.4"/>
+      <stop offset="1" stop-color="#7fa048" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="2" y="2" width="92" height="92" rx="27" fill="url(#tile)"/>
+  <rect x="2" y="2" width="92" height="92" rx="27" fill="url(#warm)"/>
+  <rect x="2.75" y="2.75" width="90.5" height="90.5" rx="26.25" fill="none" stroke="#a6c66e" stroke-opacity="0.2" stroke-width="1.5"/>
+  <path fill="url(#letter)" fill-rule="evenodd" d="M24 21.5H48C66.2 21.5 80 33.2 80 48.25C80 63.3 66.2 75 48 75H24V21.5ZM36 32.75V63.75H48.5C57.6 63.75 64.5 57.2 64.5 48.25C64.5 39.3 57.6 32.75 48.5 32.75H36Z"/>
+  <path fill="#c3f6b2" d="M44.2 40.6L56.6 48.25L44.2 55.9V40.6Z"/>
+</svg>
